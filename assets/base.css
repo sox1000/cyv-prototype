@@ -256,6 +256,13 @@ h1 em{font-style:normal;color:var(--ink-accent)}
 .nearby-band .band-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:4px}
 .nearby-band h2{font-size:1.25rem}
 .nearby-band .band-why{font-size:.85rem;color:var(--ink-soft)}
+/* Sister-site link (v1.6): wake pages only, see docs/specs/wakevenues-link.md */
+.sister-link{margin-top:40px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--accent-line);border-radius:var(--radius);padding:22px 24px}
+.sister-link>div{flex:1 1 380px;min-width:0}
+.sister-link h2{font-size:1.2rem;margin:2px 0 8px}
+.sister-link p{margin:0;color:var(--ink-soft);max-width:62ch}
+.sister-link .sister-eyebrow{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--ink-accent)}
+.sister-link .btn{flex:0 0 auto}
 .tag-dist{background:var(--paper);border:1px solid var(--line);color:var(--ink-soft);font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:var(--radius-pill)}
 
 /* ============================================================
