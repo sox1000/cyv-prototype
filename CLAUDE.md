@@ -31,7 +31,7 @@ venue styles: /venue-styles index (inspiration), cinema hub /venue-styles/cinema
 virtual tours /matterport-venue-virtual-tours (by style, occasion, region), groups index /groups (URL to confirm) + /group/showcase-cinemas; nav matches live menu (adds Virtual Tours, Groups, Christmasvenues.com) — v1.3 /
 destinations hub T6b at /venue-directory (decided 24 Nov 2026: keeps the live URL, replaces Map Search; Venue Search in the menu points here) — v1.4 /
 transport and areas: "Getting there" on venue detail, station/airport Near filter and card line on listings, area variant of T1 at /hire/uk/east-london/shoreditch/conference (nearby areas, other areas of London), "Popular area searches" on /venue-directory — v1.5 /
-WakeVenues link on wake pages: sister-site block after results + one FAQ on /hire/uk/hampshire/southampton/funeral-wake, shown only when WakeVenues has an indexed page for the place — v1.6
+sister-site links: block after results + one FAQ on wake (WakeVenues), baby shower (BabyShowerVenues) and prom (PromVenues) listings, shown only when the sister site has an indexed page for the place; prototype on /hire/uk/hampshire/southampton/funeral-wake — v1.6
 
 TODO (in order): enquiry flow + thank-you (noindex) · per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
@@ -44,7 +44,7 @@ page-rules-cyv-mv.md — which page type owns which search; CYV ranks venues (in
 specs/room-page-faqs.md — room page FAQ templates, one per field
 specs/filter-field-mapping.md — CMS field behind each filter; filter set per occasion; fields to add
 specs/venue-occasion-copy.md — venue × occasion copy order: venue text, then occasion × style template filled with data, then generic
-specs/wakevenues-link.md — one link from CYV wake pages to the matching WakeVenues town/county page; sitemap match, conditions
+specs/sister-site-links.md — one link from CYV wake, baby shower and prom pages to the matching WakeVenues/BabyShowerVenues/PromVenues page; occasion config, sitemap match, conditions
 specs/transport-and-areas.md — NaPTAN POI table, nearest station/metro/airport rules (airports corporate only), area pages under city subdivisions, phase-2 station/airport pages
 room-tree-eligibility-43-occasions.md — SUPERSEDED by page-rules-cyv-mv.md (/room-hire results retired)
 urgent-seo-fixes + template-architecture — background/audit context
