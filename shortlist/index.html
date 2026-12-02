@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<!-- v1.7 SHORTLIST (/shortlist, URL to confirm against the live site). The visitor's saved venues
+     (cookie or account), compared side by side, with one enquiry to several venues. noindex. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,follow">
+<title>Your Shortlist | ChooseYourVenue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/tokens-cyv.css"><link rel="stylesheet" href="/assets/base.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">choose<span>your</span>venue</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/venue-directory">Venue Search</a>
+      <a href="/event-types">Event Types</a>
+      <a href="/venue-styles">Venue Styles</a>
+      <a href="/venue-offers">Offers</a>
+      <details class="nav-more"><summary>More</summary>
+        <div class="nav-more-panel">
+          <a href="/matterport-venue-virtual-tours">Virtual Tours</a>
+          <a href="/groups">Groups</a>
+          <a href="/blog">News</a>
+          <a href="https://www.christmasvenues.com/">Christmasvenues.com</a><!-- seasonal: show 1 Sep to 31 Dec -->
+        </div>
+      </details>
+    </nav>
+    <!-- Shortlist (v1.7): {shortlistCount} from the visitor's saved venues; hidden count when 0 -->
+    <a class="header-shortlist" href="/shortlist" aria-label="Shortlist, 2 venues saved"><span aria-hidden="true">&#9825;</span><span class="count">2</span></a>
+    <a class="header-cta" href="/advertising">+ List your venue</a>
+    <details class="menu-toggle">
+      <summary>Menu</summary>
+      <nav class="menu-panel" aria-label="Mobile navigation">
+        <a href="/venue-directory">Venue Search</a>
+        <a href="/event-types">Event Types</a>
+        <a href="/venue-styles">Venue Styles</a>
+        <a href="/matterport-venue-virtual-tours">Virtual Tours</a>
+        <a href="/groups">Groups</a>
+        <a href="/venue-offers">Offers</a>
+        <a href="/blog">News</a>
+        <a href="https://www.christmasvenues.com/">Christmasvenues.com</a>
+        <a href="/shortlist">Shortlist (2)</a>
+        <a class="header-cta" href="/advertising">+ List your venue</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main>
+<main>
+<div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">Your shortlist</li>
+    </ol>
+  </nav>
+
+  <section class="hero">
+    <p class="eyebrow">Saved venues</p>
+    <h1>Your <em>shortlist</em></h1>
+    <div class="intro">
+      <p class="lead">Venues you have saved with the heart. Compare them here, then send one enquiry to several at once. It's free, and each venue replies to you directly.</p>
+    </div>
+  </section>
+
+  <!-- {shortlist}: the visitor's saved venues. Empty state: "Nothing saved yet" + link to /venue-directory -->
+  <section class="section">
+    <h2>2 saved <span>venues</span></h2>
+    <div class="card-grid-3" style="margin-top:14px">
+      <a class="tile-card" href="/venues/hilton-bournemouth">
+        <div class="tile-media"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="Hilton Bournemouth" width="640" height="420" loading="lazy"></div>
+        <div class="tile-body"><div class="t">Hilton Bournemouth</div><div class="c">Bournemouth · 12 rooms · up to 306</div></div>
+      </a>
+      <a class="tile-card" href="/venues/vue-cinema-northampton">
+        <div class="tile-media"><img src="https://images.cye-group.com/Assets/58061/big.webp" alt="Vue Cinema Northampton" width="640" height="420" loading="lazy"></div>
+        <div class="tile-body"><div class="t">Vue Cinema Northampton</div><div class="c">Northampton · 9 screens · up to 400</div></div>
+      </a>
+    </div>
+    <p style="margin-top:22px"><a class="btn btn-solid" href="#">Enquire to both venues</a> <a class="btn btn-ghost" href="/venue-directory" style="margin-left:8px">Keep browsing</a></p>
+    <p class="proto-note">Prototype note: the shortlist lives in a cookie for visitors and in the account when signed in. "Enquire to both" opens one enquiry form that goes to every saved venue (enquiry flow is on the TODO list). The heart in the header shows the count; the count is hidden when nothing is saved.</p>
+  </section>
+</div>
+</main>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <!-- {CompanyName}, {CompanyAddress} -->
+    <div><div class="logo" style="color:#fff">choose<span>your</span>venue</div><p style="margin-top:10px">Chooseyourevent.com Ltd, Taunton TA1 2UH</p></div>
+    <nav aria-label="Footer menu"><h2>Menu</h2><a href="/">Home</a><a href="/event-types">Event Types</a><a href="/venue-offers">Special offers</a><a href="/blog">Blog</a></nav>
+    <nav aria-label="Useful links"><h2>Useful links</h2><a href="/about-us">About us</a><a href="/contact-us">Contact us</a><a href="/advertising">List your venue</a></nav>
+  </div>
+  <div class="legal wrap">© 2004–2026 Chooseyourevent.com Ltd</div>
+</footer>
+</body>
+</html>

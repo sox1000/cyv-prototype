@@ -29,6 +29,23 @@ address{font-style:normal}
 .header-cta{white-space:nowrap;background:var(--accent);color:var(--ink);font-weight:700;padding:10px 18px;border-radius:var(--radius-pill);font-size:.9rem;transition:background .15s}
 .header-cta:hover{background:var(--accent-strong);text-decoration:none}
 @media(max-width:1240px){.main-nav{gap:14px;font-size:.88rem}}
+/* v1.7 (2 Dec 2026): four links in the header, the rest under More
+   (<details>, no JavaScript), and the shortlist heart before the CTA */
+.main-nav{align-items:center}
+.nav-more{position:relative}
+.nav-more summary{list-style:none;cursor:pointer;color:var(--ink-soft);font-weight:600;white-space:nowrap}
+.nav-more summary::-webkit-details-marker{display:none}
+.nav-more summary::after{content:" \25BE";font-size:.8em}
+.nav-more summary:hover,.nav-more[open] summary,.nav-more summary.is-current{color:var(--ink)}
+.nav-more summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 5px var(--accent)}
+.nav-more-panel{position:absolute;top:calc(100% + 14px);right:0;min-width:220px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:6px 0;display:flex;flex-direction:column;z-index:60}
+.nav-more-panel a{padding:10px 18px}
+.nav-more-panel a:hover{background:var(--accent-soft)}
+.site-header .wrap>.header-shortlist{margin-left:auto}
+.header-shortlist{display:inline-flex;align-items:center;gap:6px;height:42px;padding:0 14px;border:1.5px solid var(--line);border-radius:var(--radius-pill);color:var(--ink);font-weight:700;font-size:1.05rem;white-space:nowrap}
+.header-shortlist:hover{border-color:var(--ink-accent-deep);text-decoration:none}
+.header-shortlist .count{font-size:.8rem;background:var(--accent);border-radius:var(--radius-pill);padding:1px 8px}
+@media(max-width:1100px){.site-header .header-shortlist{display:none}}
 @media(max-width:1100px){.main-nav{display:none}}
 /* Phone menu: <details>, so it works without JavaScript */
 .menu-toggle{display:none;position:static}
@@ -430,6 +447,14 @@ main:has(> .advertise:last-child) + .site-footer{margin-top:0}
 .route-list a span{display:block;font-weight:400;color:var(--ink-soft);font-size:.9rem}
 .route-list a:hover{border-color:var(--accent);text-decoration:none}
 .search-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+/* v1.7: search card beside the hub hero (event-types hubs) */
+.hub-search{margin-top:12px;padding:22px}
+.hub-search h2{font-size:1.05rem;margin-bottom:14px;border-bottom:2px solid var(--accent);display:inline-block;padding-bottom:4px}
+.hub-search .field{margin-bottom:12px}
+.hub-search .btn{width:100%;text-align:center;padding:12px 16px;font:inherit;font-size:.95rem;font-weight:700;border:0;cursor:pointer}
+.hub-search .btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 5px var(--accent)}
+.hub-search .route-list{margin-top:14px;gap:6px}
+.hub-search .route-list a{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 0 2px;font-size:.92rem}
 
 /* ============================================================
    v1.5: Transport and areas (26 Nov 2026). Tokens only.
