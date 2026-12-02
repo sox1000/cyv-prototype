@@ -31,7 +31,8 @@ venue styles: /venue-styles index (inspiration), cinema hub /venue-styles/cinema
 virtual tours /matterport-venue-virtual-tours (by style, occasion, region), groups index /groups (URL to confirm) + /group/showcase-cinemas; nav matches live menu (adds Virtual Tours, Groups, Christmasvenues.com) — v1.3 /
 destinations hub T6b at /venue-directory (decided 24 Nov 2026: keeps the live URL, replaces Map Search; Venue Search in the menu points here) — v1.4 /
 transport and areas: "Getting there" on venue detail, station/airport Near filter and card line on listings, area variant of T1 at /hire/uk/east-london/shoreditch/conference (nearby areas, other areas of London), "Popular area searches" on /venue-directory — v1.5 /
-WakeVenues link on wake pages: sister-site block after results + one FAQ on /hire/uk/hampshire/southampton/funeral-wake, shown only when WakeVenues has an indexed page for the place — v1.6
+WakeVenues link on wake pages: sister-site block after results + one FAQ on /hire/uk/hampshire/southampton/funeral-wake, shown only when WakeVenues has an indexed page for the place — v1.6 /
+christening hub hero: Popular locations moved beside the search card to fill the empty left column (`.hub-popular`, stacks under the card on phones): v1.8
 
 TODO (in order): enquiry flow + thank-you (noindex) · per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
