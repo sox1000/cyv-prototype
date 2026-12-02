@@ -46,6 +46,7 @@ specs/room-page-faqs.md — room page FAQ templates, one per field
 specs/filter-field-mapping.md — CMS field behind each filter; filter set per occasion; fields to add
 specs/venue-occasion-copy.md — venue × occasion copy order: venue text, then occasion × style template filled with data, then generic
 specs/wakevenues-link.md — one link from CYV wake pages to the matching WakeVenues town/county page; sitemap match, conditions
+specs/churches.md — church list for "Near your church": OpenStreetMap (ODbL), Poi table Type church, quarterly refresh
 specs/transport-and-areas.md — NaPTAN POI table, nearest station/metro/airport rules (airports corporate only), area pages under city subdivisions, phase-2 station/airport pages
 room-tree-eligibility-43-occasions.md — SUPERSEDED by page-rules-cyv-mv.md (/room-hire results retired)
 urgent-seo-fixes + template-architecture — background/audit context
