@@ -480,3 +480,30 @@ main:has(> .advertise:last-child) + .site-footer{margin-top:0}
 .hub-popular h2 span{color:var(--ink-accent)}
 .hub-popular p{color:var(--ink-soft);margin-bottom:14px;max-width:65ch}
 @media(max-width:900px){.hero-grid .hub-search{grid-column:auto;grid-row:auto}.hub-popular{grid-column:auto;order:2}}
+/* v1.9 results map: "View on map" links to #map; :target shows it (no JS) */
+.results-map{display:none;margin:8px 0 28px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;scroll-margin-top:96px}
+.results-map:target{display:block}
+.results-map-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.results-map-head h2{font-size:1.2rem}
+.results-map-head a{color:var(--ink-accent-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.results-map svg{display:block;width:100%;height:auto;border-radius:10px;background:var(--map-land)}
+.rm-water{fill:var(--map-water)}
+.rm-road{fill:none;stroke:var(--map-road);stroke-width:5;stroke-linecap:round}
+.rm-place{font:italic 600 13px var(--font-display);fill:var(--ink-soft)}
+.rm-dot{fill:var(--ink-soft);opacity:.5}
+.rm-pin circle{fill:var(--ink-accent-deep);stroke:var(--card);stroke-width:2}
+.rm-pin text{font:700 12px var(--font-body);fill:var(--card);text-anchor:middle}
+.rm-label{font:600 13px var(--font-body);fill:var(--ink);paint-order:stroke;stroke:var(--map-land);stroke-width:4px;stroke-linejoin:round}
+.rm-scale{stroke:var(--ink-soft);stroke-width:2}
+.rm-small{font:12px var(--font-body);fill:var(--ink-soft)}
+.results-map-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:.9rem;color:var(--ink-soft);list-style:none;padding:0}
+.results-map-key b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--ink-accent-deep);color:var(--card);font-size:.75rem;margin-right:6px}
+/* v1.9 filter panel tidy: legend sits inside the fieldset (no line beside it),
+   selects use the body font and have a gap between them */
+.filters legend{float:left;width:100%;padding:0 0 8px}
+.filters legend + *{clear:both}
+.filters fieldset > *:not(legend){clear:both}
+.filters select{font:inherit;font-size:.92rem;padding:9px 10px}
+.filters select + select{margin-top:8px}
+.filters select:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--accent)}
+.filters button{font:inherit;font-weight:700}

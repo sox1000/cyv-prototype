@@ -31,3 +31,10 @@
   --radius-pill:999px;
   --shadow:0 1px 2px rgba(30,35,24,.05),0 8px 24px rgba(30,35,24,.06);
 }
+
+/* v1.9 results map (schematic in the prototype; the live map uses its own tiles) */
+:root{
+  --map-land:#F1F2EA;
+  --map-water:#D5E4E8;
+  --map-road:#FFFFFF;
+}
