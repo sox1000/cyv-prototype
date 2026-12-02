@@ -507,3 +507,21 @@ main:has(> .advertise:last-child) + .site-footer{margin-top:0}
 .filters select + select{margin-top:8px}
 .filters select:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--accent)}
 .filters button{font:inherit;font-weight:700}
+/* v1.10 enquiry flow */
+.field .check,label.check{display:flex;gap:10px;align-items:flex-start;font-weight:500;cursor:pointer}
+label.check input{width:auto;margin-top:4px;accent-color:var(--ink-accent)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.captcha-slot{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-size:.88rem;color:var(--ink-soft);background:var(--paper)}
+.enquiry-about img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:10px;margin-bottom:12px}
+.enquiry-context{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--accent-soft);border:1px solid var(--accent-line);font-weight:600}
+.enquiry-context a{color:var(--ink-accent-deep);text-decoration:underline;text-underline-offset:3px}
+.next-steps{margin:0 0 0 20px;display:grid;gap:8px;color:var(--ink-soft)}
+.package-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.package-actions .btn{padding:9px 16px;font-size:.9rem}
+.shortlist-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.shortlist-item:first-child{border-top:0}
+.shortlist-item .t{font-weight:700}
+.shortlist-item .c{font-size:.88rem;color:var(--ink-soft)}
+.shortlist-item a.remove{font-size:.88rem;color:var(--ink-accent-deep);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+button.btn{font:inherit;font-weight:700;border:0;cursor:pointer}
+button.btn-xl{font-size:1rem}

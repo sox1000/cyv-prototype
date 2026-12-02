@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- v1.10 ENQUIRY THANK-YOU (/enquiry/thanks, live route). noindex. Conversion tracking fires here. Shown only when at least one venue was sent the enquiry; otherwise an error page that keeps the form. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,follow">
+<title>Enquiry sent | ChooseYourVenue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/tokens-cyv.css"><link rel="stylesheet" href="/assets/base.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">choose<span>your</span>venue</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/venue-directory">Venue Search</a>
+      <a href="/event-types">Event Types</a>
+      <a href="/venue-styles">Venue Styles</a>
+      <a href="/venue-offers">Offers</a>
+      <details class="nav-more"><summary>More</summary>
+        <div class="nav-more-panel">
+          <a href="/matterport-venue-virtual-tours">Virtual Tours</a>
+          <a href="/groups">Groups</a>
+          <a href="/blog">News</a>
+          <a href="https://www.christmasvenues.com/">Christmasvenues.com</a><!-- seasonal: show 1 Sep to 31 Dec -->
+        </div>
+      </details>
+    </nav>
+    <!-- Shortlist (v1.7): {shortlistCount} from the visitor's saved venues; hidden count when 0 -->
+    <a class="header-shortlist" href="/shortlist" aria-label="Shortlist, 2 venues saved"><span aria-hidden="true">&#9825;</span><span class="count">2</span></a>
+    <a class="header-cta" href="/advertising">+ List your venue</a>
+    <details class="menu-toggle">
+      <summary>Menu</summary>
+      <nav class="menu-panel" aria-label="Mobile navigation">
+        <a href="/venue-directory">Venue Search</a>
+        <a href="/event-types">Event Types</a>
+        <a href="/venue-styles">Venue Styles</a>
+        <a href="/matterport-venue-virtual-tours">Virtual Tours</a>
+        <a href="/groups">Groups</a>
+        <a href="/venue-offers">Offers</a>
+        <a href="/blog">News</a>
+        <a href="https://www.christmasvenues.com/">Christmasvenues.com</a>
+        <a href="/shortlist">Shortlist (2)</a>
+        <a class="header-cta" href="/advertising">+ List your venue</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Enquiry sent</li></ol></nav>
+  <section class="hero">
+    <p class="eyebrow">Enquiry sent</p>
+    <h1>Thank you, <em>your enquiry is on its way</em></h1>
+    <div class="intro"><p>We've sent it to <strong>Hilton Bournemouth</strong><!-- {sentVenueNames} -->. They'll reply to you directly, usually within one working day. A copy is in your inbox, with your reference <strong>CYV-48213</strong><!-- {enquiryRef} -->.</p></div>
+  </section>
+  <section class="section">
+    <h2>While you wait: <span>similar venues</span></h2>
+    <p>Families and organisers often hear back faster by asking two or three venues. These are near Hilton Bournemouth and take events your size.</p>
+    <!-- {similarVenues}: same occasion, within 10 miles, capacity covers {participants}; max 3 -->
+    <div class="card-grid-3" style="margin-top:14px">
+      <a class="tile-card" href="/venues/hilton-bournemouth"><div class="tile-media"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="Bournemouth Highcliff Marriott" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Bournemouth Highcliff Marriott</div><div class="c">0.6 miles · up to 450</div></div></a>
+      <a class="tile-card" href="/venues/hilton-bournemouth"><div class="tile-media"><img src="https://images.cye-group.com/Assets/247323/big.webp" alt="The Royal Bath Hotel" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">The Royal Bath Hotel</div><div class="c">0.4 miles · up to 300</div></div></a>
+      <a class="tile-card" href="/venues/hilton-bournemouth"><div class="tile-media"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="Bournemouth Pavilion" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Bournemouth Pavilion</div><div class="c">0.3 miles · up to 1,500</div></div></a>
+    </div>
+    <p class="proto-note"><strong>Prototype note:</strong> each similar venue links to its own enquiry form, so a second enquiry is never sent without the visitor choosing it. The live thank-you page currently shows even when nothing was sent (for example after the 30-minute session runs out): it must only show after a successful send.</p>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <!-- {CompanyName}, {CompanyAddress} -->
+    <div><div class="logo" style="color:#fff">choose<span>your</span>venue</div><p style="margin-top:10px">Chooseyourevent.com Ltd, Taunton TA1 2UH</p></div>
+    <nav aria-label="Footer menu"><h2>Menu</h2><a href="/">Home</a><a href="/event-types">Event Types</a><a href="/venue-offers">Special offers</a><a href="/blog">Blog</a></nav>
+    <nav aria-label="Useful links"><h2>Useful links</h2><a href="/about-us">About us</a><a href="/contact-us">Contact us</a><a href="/advertising">List your venue</a></nav>
+  </div>
+  <div class="legal wrap">© 2004–2026 Chooseyourevent.com Ltd</div>
+</footer>
+</body>
+</html>
