@@ -106,10 +106,41 @@
         <li><span>ECOsmart venues</span><span>2</span></li>
       </ul>
       <div class="venue-actions" style="margin-top:16px">
-        <a class="btn btn-ghost" href="#" style="width:100%;text-align:center">View on map</a>
+        <a class="btn btn-ghost" href="#map" style="width:100%;text-align:center">View on map</a>
       </div>
     </aside>
    </div>
+  </section>
+
+  <!-- Results map (v1.9). "View on map" links to #map and the section shows with :target, no JS.
+       Same results and filters as the list.
+       Pins: {Latitude}/{Longitude} of each venue in the current results, numbered in result order;
+       grey dots are the rest of the {totalResults}. The live map loads its tiles only when opened. -->
+  <section id="map" class="results-map" aria-labelledby="map-title">
+    <div class="results-map-head">
+      <h2 id="map-title">Southampton christening venues on the map</h2>
+      <a href="#venue-results">Hide map</a>
+    </div>
+    <svg viewBox="0 0 640 360" role="img" aria-label="Map of Southampton showing the venues on this page">
+          <path class="rm-water" d="M0 250 C90 235 150 215 205 200 C235 192 255 205 275 215 C300 230 330 270 380 300 C420 325 470 345 520 360 L0 360 Z"/>
+          <path class="rm-water" d="M150 150 C175 165 195 185 215 200 L205 207 C185 192 165 172 143 158 Z"/>
+          <path class="rm-water" d="M268 213 C285 190 292 160 300 130 C305 112 312 98 322 85 L330 90 C320 104 314 118 309 134 C301 164 294 194 279 220 Z"/>
+          <path class="rm-road" d="M60 120 C160 110 260 105 360 95 C450 86 540 80 640 72"/>
+          <path class="rm-road" d="M250 360 C255 300 255 240 258 190 C262 130 270 70 280 0"/>
+          <path class="rm-road" d="M330 170 C400 160 480 150 640 150"/>
+          <text class="rm-place" x="200" y="150">Southampton</text>
+          <text class="rm-place" x="420" y="135">West End</text>
+          <text class="rm-place" x="80" y="290">Southampton Water</text>
+          <text class="rm-place" x="460" y="235">Hamble</text>
+          <circle class="rm-dot" cx="235" cy="165" r="5"/><circle class="rm-dot" cx="262" cy="150" r="5"/><circle class="rm-dot" cx="300" cy="105" r="5"/><circle class="rm-dot" cx="215" cy="125" r="5"/><circle class="rm-dot" cx="340" cy="140" r="5"/><circle class="rm-dot" cx="470" cy="210" r="5"/><circle class="rm-dot" cx="150" cy="105" r="5"/><circle class="rm-dot" cx="500" cy="175" r="5"/>
+          <g class="rm-pin" transform="translate(283 200)"><circle r="11"/><text y="4">1</text></g><text class="rm-label" x="299" y="205">Harbour Hotel Southampton</text>
+          <g class="rm-pin" transform="translate(560 60)"><circle r="11"/><text y="4">2</text></g><text class="rm-label" x="544" y="65" text-anchor="end">New Place Hotel</text>
+          <g class="rm-pin" transform="translate(230 212)"><circle r="11"/><text y="4">3</text></g><text class="rm-label" x="214" y="217" text-anchor="end">Blue Funnel Cruises</text>
+          <line class="rm-scale" x1="530" y1="335" x2="610" y2="335"/><text class="rm-small" x="545" y="327">2 miles</text>
+          <text class="rm-small" x="614" y="30">N ↑</text>
+        </svg>
+    <ul class="results-map-key"><li><b>1</b>Harbour Hotel Southampton</li><li><b>2</b>New Place Hotel</li><li><b>3</b>Blue Funnel Cruises</li><li>Grey dots: other venues in the results</li></ul>
+    <p class="proto-note">Prototype: a drawn map stands in for the live map. The developer plugs in the existing map provider here, with the same pins and filters applied.</p>
   </section>
 
   <div class="layout">
@@ -160,7 +191,7 @@
       <p class="proto-note"><strong>Prototype note:</strong> christening filters differ from conference ones. Guests and price per head use the venue's own christening figures from "Venue Caters For", not general capacity.</p>
     </aside>
 
-    <section aria-label="Venue results">
+    <section id="venue-results" aria-label="Venue results">
       <div class="results-head">
         <h2><strong>24</strong> christening party venues in Southampton</h2>
         <div class="sort">
