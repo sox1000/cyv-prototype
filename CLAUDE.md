@@ -33,9 +33,10 @@ destinations hub T6b at /venue-directory (decided 24 Nov 2026: keeps the live UR
 transport and areas: "Getting there" on venue detail, station/airport Near filter and card line on listings, area variant of T1 at /hire/uk/east-london/shoreditch/conference (nearby areas, other areas of London), "Popular area searches" on /venue-directory — v1.5 /
 WakeVenues link on wake pages: sister-site block after results + one FAQ on /hire/uk/hampshire/southampton/funeral-wake, shown only when WakeVenues has an indexed page for the place — v1.6 /
 christening hub hero: Popular locations moved beside the search card to fill the empty left column (`.hub-popular`, stacks under the card on phones): v1.8 /
+enquiry flow: /enquiry/new/2245 (venue, offer line), /enquiry/new/2245/room/27076 (room), /enquiry/new/3112 (package), /shortlist (one enquiry to saved items), /enquiry/thanks; every Enquire and Add to shortlist button wired, package and offer buttons added; live-site review in docs/specs/enquiries.md: v1.10 /
 results map: "View on map" on the Southampton christening and conference listings opens a map above the results (#map + :target, no JS; drawn stand-in for the live map provider, pins from venue lat/lng): v1.9
 
-TODO (in order): enquiry flow + thank-you (noindex) · per-template integration specs
+TODO (in order): per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
 spec, schema blocks)
 
@@ -47,6 +48,7 @@ specs/room-page-faqs.md — room page FAQ templates, one per field
 specs/filter-field-mapping.md — CMS field behind each filter; filter set per occasion; fields to add
 specs/venue-occasion-copy.md — venue × occasion copy order: venue text, then occasion × style template filled with data, then generic
 specs/wakevenues-link.md — one link from CYV wake pages to the matching WakeVenues town/county page; sitemap match, conditions
+specs/enquiries.md — live-site enquiry review (abuse, lost room/offer/package, silent failures) + enquiry and shortlist placement per page
 specs/churches.md — church list for "Near your church": OpenStreetMap (ODbL), Poi table Type church, quarterly refresh
 specs/transport-and-areas.md — NaPTAN POI table, nearest station/metro/airport rules (airports corporate only), area pages under city subdivisions, phase-2 station/airport pages
 room-tree-eligibility-43-occasions.md — SUPERSEDED by page-rules-cyv-mv.md (/room-hire results retired)

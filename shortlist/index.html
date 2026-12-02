@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- v1.7 SHORTLIST (/shortlist, URL to confirm against the live site). The visitor's saved venues
+<!-- v1.10 SHORTLIST + SHORTLIST ENQUIRY (/shortlist, live route: EnquiryController GET /shortlist). The visitor's saved venues
      (cookie or account), compared side by side, with one enquiry to several venues. noindex. -->
 <html lang="en-GB">
 <head>
@@ -51,7 +51,6 @@
 </header>
 
 <main>
-<main>
 <div class="wrap">
   <nav class="breadcrumbs" aria-label="Breadcrumb">
     <ol>
@@ -68,24 +67,58 @@
     </div>
   </section>
 
-  <!-- {shortlist}: the visitor's saved venues. Empty state: "Nothing saved yet" + link to /venue-directory -->
-  <section class="section">
-    <h2>2 saved <span>venues</span></h2>
-    <div class="card-grid-3" style="margin-top:14px">
-      <a class="tile-card" href="/venues/hilton-bournemouth">
-        <div class="tile-media"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="Hilton Bournemouth" width="640" height="420" loading="lazy"></div>
-        <div class="tile-body"><div class="t">Hilton Bournemouth</div><div class="c">Bournemouth · 12 rooms · up to 306</div></div>
-      </a>
-      <a class="tile-card" href="/venues/vue-cinema-northampton">
-        <div class="tile-media"><img src="https://images.cye-group.com/Assets/58061/big.webp" alt="Vue Cinema Northampton" width="640" height="420" loading="lazy"></div>
-        <div class="tile-body"><div class="t">Vue Cinema Northampton</div><div class="c">Northampton · 9 screens · up to 400</div></div>
-      </a>
-    </div>
-    <p style="margin-top:22px"><a class="btn btn-solid" href="#">Enquire to both venues</a> <a class="btn btn-ghost" href="/venue-directory" style="margin-left:8px">Keep browsing</a></p>
-    <p class="proto-note">Prototype note: the shortlist lives in a cookie for visitors and in the account when signed in. "Enquire to both" opens one enquiry form that goes to every saved venue (enquiry flow is on the TODO list). The heart in the header shows the count; the count is hidden when nothing is saved.</p>
-  </section>
+  <div class="contact-layout">
+    <section class="form-card" aria-labelledby="form-h">
+      <h2 id="form-h">One enquiry to your shortlist</h2>
+      <p>Each venue receives its own copy and replies to you directly. All fields are required unless marked optional.</p>
+      <form action="/enquiry/thanks" method="get"><!-- live: method="post" action="/enquiry" (shortlist enquiry: every saved venue, max 10) -->
+        <!-- Hidden fields the live form must post (the review found RoomId missing, so room enquiries arrived as venue enquiries):
+             __RequestVerificationToken, SingleEnquiryCompanyLocationId, RoomId, OfferId, PackageId, EnquiryTypeId, AddedBy (page source).
+             Server: validate every required field, verify the captcha token, reject a filled honeypot,
+             rate-limit by IP and email (5 per hour), cap a shortlist enquiry at 10 venues, and show an
+             error page (not "Thank you") if nothing was sent. -->
+        <div class="form-grid">
+          <div class="field"><label for="e-type">Type of event</label><select id="e-type" name="eventType" required><option selected>Conference or meeting</option><option>Christmas party</option><option>Birthday party</option><option>Christening party</option><option>Wedding reception</option><option>Funeral wake</option><option>Kids' party</option><option>Private screening</option><option>Product launch</option><option>Something else</option></select><!-- pre-selected from the page's occasion --></div>
+          <div class="field"><label for="e-date">Date of event</label><input id="e-date" name="eventDate" type="date" required></div>
+          <div class="field"><label for="e-guests">Number of guests</label><input id="e-guests" name="participants" type="number" min="1" inputmode="numeric" required></div>
+          <div class="field"><label for="e-budget">Budget (optional)</label><input id="e-budget" name="totalCost" inputmode="decimal" placeholder="£"></div>
+          <div class="field full"><label for="e-brief">Tell the venues about your event</label><textarea id="e-brief" name="additionalNote" placeholder="Timings, food, room layout, anything they should know"></textarea></div>
+          <div class="field"><label for="e-name">Your name</label><input id="e-name" name="clientName" autocomplete="name" required></div>
+          <div class="field"><label for="e-email">Email address</label><input id="e-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="e-phone">Phone (optional)</label><input id="e-phone" name="telephone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="e-company">Company (optional)</label><input id="e-company" name="clientCompany" autocomplete="organization"></div>
+          <div class="field full hp" aria-hidden="true"><label for="e-website">Leave this empty</label><input id="e-website" name="website" tabindex="-1" autocomplete="off"></div><!-- honeypot: hidden from people, bots fill it -->
+          <div class="field full">
+            <label class="check"><input type="checkbox" name="marketingOptIn" value="1"> Send me venue ideas and offers from CYE Group (optional)</label>
+            <!-- maps to the live sign-ups (Corporate Events, Christmas Parties, Events Industry, What's On); one opt-in, unticked -->
+          </div>
+          <div class="field full"><div class="captcha-slot">Captcha check (Cloudflare Turnstile, invisible for most visitors)</div><!-- {captchaSiteKey}: CaptchaSettings already exists in appsettings but is not used --></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-solid btn-xl" type="submit">Send to both venues</button>
+          <small>Free, with no booking fees. Your details go only to the venues you choose.</small>
+        </div>
+      </form>
+    </section>
+    <aside>
+      <div class="aside-card">
+        <h2>Your 2 saved venues</h2>
+        <!-- {shortlist}: saved venues, rooms and offers (each row keeps what was saved: venue, room or offer).
+             Empty state: "Nothing saved yet" + link to /venue-directory; the form is hidden. Max 10. -->
+        <ul style="list-style:none;padding:0;margin:0">
+          <li class="shortlist-item"><div><div class="t"><a href="/venues/hilton-bournemouth">Hilton Bournemouth</a></div><div class="c">Room: Phoxtrott Ballroom · up to 360</div></div><a class="remove" href="/shortlist">Remove</a></li>
+          <li class="shortlist-item"><div><div class="t"><a href="/venues/vue-cinema-northampton">Vue Cinema Northampton</a></div><div class="c">Package: Birthday party, from £12pp</div></div><a class="remove" href="/shortlist">Remove</a></li>
+        </ul>
+        <p style="margin-top:14px"><a class="btn btn-ghost" href="/venue-directory">Keep browsing</a></p>
+      </div>
+      <div class="aside-card">
+        <h2>Just one venue?</h2>
+        <p style="color:var(--ink-soft)">Use <strong>Send enquiry</strong> on the venue's own page: it goes only to that venue.</p>
+      </div>
+    </aside>
+  </div>
+  <p class="proto-note"><strong>Prototype note:</strong> the shortlist is saved in a cookie (not server memory, so it survives a restart and works across servers) and in the account when signed in. "Remove" is a small form post that works without JavaScript. The header heart shows the count, hidden at 0.</p>
 </div>
-</main>
 </main>
 
 <footer class="site-footer">

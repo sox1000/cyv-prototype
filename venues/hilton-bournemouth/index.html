@@ -219,8 +219,10 @@
           <li><span>Nearest station</span><span><a href="#getting-there">1.2 mi</a></span></li>
         </ul>
         <div class="venue-actions" style="margin-top:16px">
-          <a class="btn btn-solid btn-xl" href="#" style="width:100%;text-align:center">Send enquiry</a>
-          <a class="btn btn-ghost" href="#" style="width:100%;text-align:center">♡ Add to shortlist</a>
+          <!-- /enquiry/new/{CompanyLocationId} -->
+          <a class="btn btn-solid btn-xl" href="/enquiry/new/2245" style="width:100%;text-align:center">Send enquiry</a>
+          <!-- Add to shortlist: live POSTs /home/add-to-shortlist {companyLocationId, roomId?, offerId?, packageId?}; without JS it is a form post that returns to this page. Prototype goes to /shortlist. -->
+          <a class="btn btn-ghost" href="/shortlist" style="width:100%;text-align:center">♡ Add to shortlist</a>
         </div>
       </div>
       <!-- Conditional: live offers at this venue (ValidThrough >= today); hidden when none -->

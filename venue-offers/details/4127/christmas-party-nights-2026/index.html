@@ -168,8 +168,10 @@
         </ul>
         <p style="margin-top:12px"><span class="tag-ends soon">Ends in 23 days</span></p>
         <div class="venue-actions" style="margin-top:16px">
-          <!-- /enquiry/new/{CompanyLocationId}?enquiryTypeTex=offer&note=Venue%20offers%20enquiry (live route) -->
-          <a class="btn btn-solid btn-xl" href="/enquiry/new/2245?enquiryTypeTex=offer" style="width:100%;text-align:center">Enquire about this offer</a>
+          <!-- /enquiry/new/{CompanyLocationId}?offer={OfferId}. Live uses ?enquiryTypeTex=offer&note=... but nothing reads it and the JS skips the link, so venues never see which offer: post OfferId instead. -->
+          <a class="btn btn-solid btn-xl" href="/enquiry/new/2245?offer=4127" style="width:100%;text-align:center">Enquire about this offer</a>
+          <!-- Add to shortlist: live POSTs /home/add-to-shortlist {companyLocationId, roomId?, offerId?, packageId?}; without JS it is a form post that returns to this page. Prototype goes to /shortlist. -->
+          <a class="btn btn-ghost" href="/shortlist" style="width:100%;text-align:center">♡ Save offer to shortlist</a>
           <a class="btn btn-ghost" href="/venues/hilton-bournemouth" style="width:100%;text-align:center">View the venue</a>
         </div>
       </div>

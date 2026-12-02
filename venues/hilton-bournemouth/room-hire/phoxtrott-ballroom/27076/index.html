@@ -233,8 +233,10 @@
           <li><span>Drinks reception area</span><span>Yes</span></li>
         </ul>
         <div class="venue-actions" style="margin-top:16px">
-          <a class="btn btn-solid btn-xl" href="#" style="width:100%;text-align:center">Send enquiry</a>
-          <a class="btn btn-ghost" href="#" style="width:100%;text-align:center">♡ Add to shortlist</a>
+          <!-- /enquiry/new/{CompanyLocationId}/room/{RoomId}: the form must post RoomId -->
+          <a class="btn btn-solid btn-xl" href="/enquiry/new/2245/room/27076" style="width:100%;text-align:center">Enquire about this room</a>
+          <!-- Add to shortlist (saves the room, not just the venue): live POSTs /home/add-to-shortlist {companyLocationId, roomId?, offerId?, packageId?}; without JS it is a form post that returns to this page. Prototype goes to /shortlist. -->
+          <a class="btn btn-ghost" href="/shortlist" style="width:100%;text-align:center">♡ Save this room</a>
         </div>
       </div>
     </aside>

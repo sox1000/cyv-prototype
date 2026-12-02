@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!-- v1.10 PACKAGE ENQUIRY (/enquiry/new/{CompanyLocationId}?package={PackageId}; package id is new, the live route has none). Vue Cinema Northampton, sample CompanyLocationId 3112. noindex. -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,follow">
+<title>Enquire: Vue Cinema Northampton | ChooseYourVenue</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/tokens-cyv.css"><link rel="stylesheet" href="/assets/base.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="/">choose<span>your</span>venue</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="/venue-directory">Venue Search</a>
+      <a href="/event-types">Event Types</a>
+      <a href="/venue-styles">Venue Styles</a>
+      <a href="/venue-offers">Offers</a>
+      <details class="nav-more"><summary>More</summary>
+        <div class="nav-more-panel">
+          <a href="/matterport-venue-virtual-tours">Virtual Tours</a>
+          <a href="/groups">Groups</a>
+          <a href="/blog">News</a>
+          <a href="https://www.christmasvenues.com/">Christmasvenues.com</a><!-- seasonal: show 1 Sep to 31 Dec -->
+        </div>
+      </details>
+    </nav>
+    <!-- Shortlist (v1.7): {shortlistCount} from the visitor's saved venues; hidden count when 0 -->
+    <a class="header-shortlist" href="/shortlist" aria-label="Shortlist, 2 venues saved"><span aria-hidden="true">&#9825;</span><span class="count">2</span></a>
+    <a class="header-cta" href="/advertising">+ List your venue</a>
+    <details class="menu-toggle">
+      <summary>Menu</summary>
+      <nav class="menu-panel" aria-label="Mobile navigation">
+        <a href="/venue-directory">Venue Search</a>
+        <a href="/event-types">Event Types</a>
+        <a href="/venue-styles">Venue Styles</a>
+        <a href="/matterport-venue-virtual-tours">Virtual Tours</a>
+        <a href="/groups">Groups</a>
+        <a href="/venue-offers">Offers</a>
+        <a href="/blog">News</a>
+        <a href="https://www.christmasvenues.com/">Christmasvenues.com</a>
+        <a href="/shortlist">Shortlist (2)</a>
+        <a class="header-cta" href="/advertising">+ List your venue</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+  <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/venues/vue-cinema-northampton">Vue Cinema Northampton</a></li><li aria-current="page">Send enquiry</li></ol></nav>
+  <section class="hero">
+    <p class="eyebrow">Send an enquiry</p>
+    <h1>Enquire with <em>Vue Cinema Northampton</em></h1>
+    <div class="intro"><p>Tell the cinema about your party and they'll confirm screens, films and prices for your date.</p></div>
+  </section>
+  <div class="contact-layout">
+    <section class="form-card" aria-labelledby="form-h">
+      <h2 id="form-h">Your party</h2>
+      <p>All fields are required unless marked optional.</p>
+      <form action="/enquiry/thanks" method="get"><!-- live: method="post" action="/enquiry/new/3112" (prototype goes to the thank-you page) -->
+        <!-- Hidden fields the live form must post (the review found RoomId missing, so room enquiries arrived as venue enquiries):
+             __RequestVerificationToken, SingleEnquiryCompanyLocationId, RoomId, OfferId, PackageId, EnquiryTypeId, AddedBy (page source).
+             Server: validate every required field, verify the captcha token, reject a filled honeypot,
+             rate-limit by IP and email (5 per hour), cap a shortlist enquiry at 10 venues, and show an
+             error page (not "Thank you") if nothing was sent. -->
+        <div class="form-grid">
+          <div class="field"><label for="e-type">Type of event</label><select id="e-type" name="eventType" required><option>Conference or meeting</option><option>Christmas party</option><option selected>Birthday party</option><option>Christening party</option><option>Wedding reception</option><option>Funeral wake</option><option>Kids' party</option><option>Private screening</option><option>Product launch</option><option>Something else</option></select><!-- pre-selected from the page's occasion --></div>
+          <div class="field"><label for="e-date">Date of event</label><input id="e-date" name="eventDate" type="date" required></div>
+          <div class="field"><label for="e-guests">Number of guests</label><input id="e-guests" name="participants" type="number" min="1" inputmode="numeric" required></div>
+          <div class="field"><label for="e-budget">Budget (optional)</label><input id="e-budget" name="totalCost" inputmode="decimal" placeholder="£"></div>
+          <div class="field full"><label for="e-brief">Tell Vue Northampton about your event</label><textarea id="e-brief" name="additionalNote" placeholder="Timings, food, room layout, anything they should know"></textarea></div>
+          <div class="field"><label for="e-name">Your name</label><input id="e-name" name="clientName" autocomplete="name" required></div>
+          <div class="field"><label for="e-email">Email address</label><input id="e-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="e-phone">Phone (optional)</label><input id="e-phone" name="telephone" type="tel" autocomplete="tel"></div>
+          <div class="field"><label for="e-company">Company (optional)</label><input id="e-company" name="clientCompany" autocomplete="organization"></div>
+          <div class="field full">
+            <!-- Conditional: shown when the visitor has other venues in their shortlist. Unticked by default:
+                 a direct enquiry goes ONLY to this venue unless they tick it. {otherShortlistCount} -->
+            <label class="check"><input type="checkbox" name="alsoShortlist" value="1"> Also send this to the 1 other venue in your shortlist (Hilton Bournemouth)</label>
+          </div>
+          <div class="field full hp" aria-hidden="true"><label for="e-website">Leave this empty</label><input id="e-website" name="website" tabindex="-1" autocomplete="off"></div><!-- honeypot: hidden from people, bots fill it -->
+          <div class="field full">
+            <label class="check"><input type="checkbox" name="marketingOptIn" value="1"> Send me venue ideas and offers from CYE Group (optional)</label>
+            <!-- maps to the live sign-ups (Corporate Events, Christmas Parties, Events Industry, What's On); one opt-in, unticked -->
+          </div>
+          <div class="field full"><div class="captcha-slot">Captcha check (Cloudflare Turnstile, invisible for most visitors)</div><!-- {captchaSiteKey}: CaptchaSettings already exists in appsettings but is not used --></div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-solid btn-xl" type="submit">Send enquiry</button>
+          <small>Free, with no booking fees. Your details go only to the venue you choose.</small>
+        </div>
+      </form>
+    </section>
+    <aside>
+      <div class="aside-card enquiry-about">
+        <h2>You're enquiring about</h2>
+        <img src="https://images.cye-group.com/Assets/58061/big.webp" alt="Vue Cinema Northampton" width="640" height="420" loading="lazy">
+        <ul class="glance"><li><span>Venue</span><span>Vue Cinema Northampton</span></li><li><span>Location</span><span>Northampton town centre</span></li><li><span>Screens</span><span>9, up to 310 seats</span></li></ul>
+        <!-- Conditional: ?package={PackageId} → "Package: {PackageName}, from £{price}pp" -->
+        <p class="enquiry-context">Package: Birthday party, from £12 per guest</p>
+      </div>
+      <div class="aside-card">
+        <h2>What happens next</h2>
+        <ol class="next-steps">
+          <li>Your enquiry goes straight to the venue's events team.</li>
+          <li>They reply to you directly, usually within one working day.</li>
+          <li>You'll get a copy by email, with a link to reply.</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <!-- {CompanyName}, {CompanyAddress} -->
+    <div><div class="logo" style="color:#fff">choose<span>your</span>venue</div><p style="margin-top:10px">Chooseyourevent.com Ltd, Taunton TA1 2UH</p></div>
+    <nav aria-label="Footer menu"><h2>Menu</h2><a href="/">Home</a><a href="/event-types">Event Types</a><a href="/venue-offers">Special offers</a><a href="/blog">Blog</a></nav>
+    <nav aria-label="Useful links"><h2>Useful links</h2><a href="/about-us">About us</a><a href="/contact-us">Contact us</a><a href="/advertising">List your venue</a></nav>
+  </div>
+  <div class="legal wrap">© 2004–2026 Chooseyourevent.com Ltd</div>
+</footer>
+</body>
+</html>
