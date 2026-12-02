@@ -472,3 +472,11 @@ main:has(> .advertise:last-child) + .site-footer{margin-top:0}
 .venue-transport span{white-space:nowrap}
 .venue-transport b{font-weight:600}
 .area-row .chip small{color:var(--ink-soft);font-weight:400;margin-left:4px}
+/* v1.8 hub hero: popular locations fill the left column beside the search card */
+.hero-grid:has(.hub-popular){grid-template-rows:auto 1fr;row-gap:0}
+.hero-grid .hub-search{grid-column:2;grid-row:1 / span 2}
+.hub-popular{grid-column:1;padding-top:30px}
+.hub-popular h2{font-size:1.5rem;margin-bottom:6px}
+.hub-popular h2 span{color:var(--ink-accent)}
+.hub-popular p{color:var(--ink-soft);margin-bottom:14px;max-width:65ch}
+@media(max-width:900px){.hero-grid .hub-search{grid-column:auto;grid-row:auto}.hub-popular{grid-column:auto;order:2}}
