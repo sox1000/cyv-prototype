@@ -498,3 +498,12 @@ main:has(> .advertise:last-child) + .site-footer{margin-top:0}
 .rm-small{font:12px var(--font-body);fill:var(--ink-soft)}
 .results-map-key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:.9rem;color:var(--ink-soft);list-style:none;padding:0}
 .results-map-key b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--ink-accent-deep);color:var(--card);font-size:.75rem;margin-right:6px}
+/* v1.9 filter panel tidy: legend sits inside the fieldset (no line beside it),
+   selects use the body font and have a gap between them */
+.filters legend{float:left;width:100%;padding:0 0 8px}
+.filters legend + *{clear:both}
+.filters fieldset > *:not(legend){clear:both}
+.filters select{font:inherit;font-size:.92rem;padding:9px 10px}
+.filters select + select{margin-top:8px}
+.filters select:focus-visible{outline:2px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--accent)}
+.filters button{font:inherit;font-weight:700}
