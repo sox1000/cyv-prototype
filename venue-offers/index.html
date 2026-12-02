@@ -108,7 +108,7 @@
   </section>
 
   <div class="layout">
-    <aside class="filters" aria-label="Filter offers">
+    <aside class="filters" id="filters" aria-label="Filter offers">
       <div class="filters-title">Filter offers</div>
       <fieldset>
         <legend>Location</legend>
@@ -131,10 +131,12 @@
         <label><input type="radio" name="ends"> In the next 3 months</label>
       </fieldset>
       <button class="filter-apply" type="button">Update offers</button>
+      <a class="filters-back" href="#venue-results">Back to results</a>
     </aside>
 
-    <section aria-label="Offer results">
+    <section id="venue-results" aria-label="Offer results">
       <div class="results-head">
+        <a class="filters-jump" href="#filters">Filter results</a><!-- phones only: filters sit after the results -->
         <h2><strong>38</strong> live offers across the UK</h2>
         <div class="sort">
           <label for="sort">Sort by</label>

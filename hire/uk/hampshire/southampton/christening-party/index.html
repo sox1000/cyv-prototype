@@ -93,8 +93,8 @@
     <h1>Christening Party Venues in <em>Southampton</em></h1>
     <p class="updated">Updated <strong>July 2026</strong> · 24 venues listed</p>
     <div class="intro">
-      <p class="lead">A christening reception should feel effortless — somewhere close to the church, easy for grandparents to reach, and relaxed enough that a room full of prams and toddlers is welcomed rather than tolerated. Southampton makes that easy, with everything from waterside hotel suites at Ocean Village to village pubs on the edge of the New Forest.</p>
-      <p>We've gathered 24 venues across the city and surrounding SO postcodes, from intimate private dining rooms for 30 guests to function suites holding 300 or more. Compare capacities and hire rates below, shortlist your favourites, and enquire directly — free, with no booking fees.</p>
+      <p class="lead">A christening reception should feel effortless: somewhere close to the church, easy for grandparents to reach, and relaxed enough that a room full of prams and toddlers is welcomed rather than tolerated. Southampton makes that easy, with everything from waterside hotel suites at Ocean Village to village pubs on the edge of the New Forest.</p>
+      <p>We've gathered 24 venues across the city and surrounding SO postcodes, from intimate private dining rooms for 30 guests to function suites holding 300 or more. Compare capacities and hire rates below, shortlist your favourites, and enquire directly. It's free, with no booking fees.</p>
     </div>
     </div>
     <aside class="glance-card" aria-label="Southampton christening venues at a glance">
@@ -144,7 +144,7 @@
   </section>
 
   <div class="layout">
-    <aside class="filters" aria-label="Filter venues">
+    <aside class="filters" id="filters" aria-label="Filter venues">
       <!-- Christening filter set (OccasionConfig "christening-party".filters).
            Every group reads a field the CMS already holds; see
            docs/specs/filter-field-mapping.md. A group renders only when
@@ -188,11 +188,13 @@
         <label><input type="checkbox"> ECOsmart (sustainable events)</label><!-- ECOsmart Venues -->
       </fieldset>
       <button class="filter-apply" type="button">Update results</button>
+      <a class="filters-back" href="#venue-results">Back to results</a>
       <p class="proto-note"><strong>Prototype note:</strong> christening filters differ from conference ones. Guests and price per head use the venue's own christening figures from "Venue Caters For", not general capacity.</p>
     </aside>
 
     <section id="venue-results" aria-label="Venue results">
       <div class="results-head">
+        <a class="filters-jump" href="#filters">Filter results</a><!-- phones only: filters sit after the results -->
         <h2><strong>24</strong> christening party venues in Southampton</h2>
         <div class="sort">
           <label for="sort">Sort by</label>

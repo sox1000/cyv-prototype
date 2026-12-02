@@ -525,3 +525,13 @@ label.check input{width:auto;margin-top:4px;accent-color:var(--ink-accent)}
 .shortlist-item a.remove{font-size:.88rem;color:var(--ink-accent-deep);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 button.btn{font:inherit;font-weight:700;border:0;cursor:pointer}
 button.btn-xl{font-size:1rem}
+/* v1.11 phones: results first, filters after them (no JS). "Filter results" jumps down; "Back to results" returns. */
+.filter-apply{font:inherit;font-weight:700;font-size:.95rem;color:var(--ink)}
+.filters-jump,.filters-back{display:none}
+@media(max-width:900px){
+  .layout > .filters{order:2;scroll-margin-top:84px}
+  .layout > section{order:1;scroll-margin-top:84px}
+  .filters-jump{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--ink-accent-deep);color:var(--ink-accent-deep);border-radius:var(--radius-pill);padding:8px 16px;font-weight:700;font-size:.9rem}
+  .filters-jump::before{content:"";width:14px;height:10px;background:linear-gradient(currentColor,currentColor) 0 0/100% 2px no-repeat,linear-gradient(currentColor,currentColor) 2px 4px/10px 2px no-repeat,linear-gradient(currentColor,currentColor) 4px 8px/6px 2px no-repeat}
+  .filters-back{display:block;text-align:center;margin-top:12px;color:var(--ink-accent-deep);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+}
