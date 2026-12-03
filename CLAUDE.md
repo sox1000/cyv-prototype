@@ -40,7 +40,8 @@ homepage rebuilt: 3-field search + popular searches, occasions (8), popular loca
 homepage colour bands (`.hband`): white band for occasions + locations, full-width lime offer band, venue styles mosaic, pale lime guides band with a feature guide, ink and olive promo cards, ink "Why use" band with numbers: v1.13 /
 home hero: one large featured-venue photo with a caption card linking to the venue ({heroFeature} = first MainSlideshow slide), replacing the two floating photos and stat bubble; search fields use the site font: v1.14 /
 home hero background flat white (lime fade removed): v1.15 /
-home hero full-width photo like the live site but ONE image (no slideshow), dark fade behind the text, white labelled search panel, stats + "Featured venue" card linking to the venue ({heroFeature}): v1.16
+home hero full-width photo like the live site but ONE image (no slideshow), dark fade behind the text, white labelled search panel, stats + "Featured venue" card linking to the venue ({heroFeature}): v1.16 /
+home uses live images: Red Bull Racing MK-7 hero, partner logo row under the hero (12 groups from the live slider, static, greyscale until hover), location photo tiles (London, Birmingham, Manchester, Glasgow, Cardiff, Reading) + chips, featured = venue of the month + recent venues, guides = real blog posts; live URLs noted in comments: v1.17
 
 TODO (in order): per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
