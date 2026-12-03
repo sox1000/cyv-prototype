@@ -711,3 +711,26 @@ button.btn-xl{font-size:1rem}
 .dest-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .dest-strip .loc-tile{aspect-ratio:4/3}
 @media(max-width:700px){.dest-feature{aspect-ratio:4/3}.dest-feature-text b{font-size:1.5rem}.dest-strip{grid-template-columns:1fr 1fr}}
+/* v1.22 city guide */
+.city-hero{position:relative;overflow:hidden;background:var(--footer-bg);color:#fff;padding:24px 0 48px}
+.city-hero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.city-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(20,23,15,.9),rgba(20,23,15,.65) 55%,rgba(20,23,15,.3))}
+.city-hero-inner{position:relative;z-index:2}
+.city-hero .breadcrumbs a,.city-hero .breadcrumbs li{color:#E6E9DC}
+.city-hero .eyebrow{color:var(--accent);margin-top:36px}
+.city-hero h1{color:#fff;max-width:20ch;font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.1}
+.city-hero h1 em{color:var(--accent);font-style:normal}
+.city-hero .sub{color:#E6E9DC;max-width:58ch;margin-top:12px;font-size:1.08rem}
+.city-stats{list-style:none;padding:0;margin:26px 0;display:flex;gap:32px;flex-wrap:wrap;color:#D5DACB}
+.city-stats b{display:block;font-family:var(--font-display);font-size:1.5rem;color:#fff}
+.city-layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:start}
+.city-main p{max-width:68ch;color:var(--ink-soft);margin-top:10px}
+.city-main p a{color:var(--ink-accent-deep)}
+.city-aside{position:sticky;top:88px;display:grid;gap:18px;margin-top:52px}
+.fact-list{margin:14px 0 0 18px;color:var(--ink-soft);display:grid;gap:6px}
+.travel-list{margin:0;display:grid;gap:4px}
+.travel-list dt{font-weight:700;margin-top:8px}
+.travel-list dd{margin:0;color:var(--ink-soft);font-size:.94rem}
+.faq h2 span{color:var(--ink-accent)}
+@media(max-width:900px){.city-layout{grid-template-columns:1fr}.city-aside{position:static;margin-top:24px}}
+.city-aside .aside-card + .aside-card{margin-top:0}
