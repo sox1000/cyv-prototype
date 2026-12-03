@@ -46,7 +46,8 @@ home hero copy: "Find the right venue for every occasion" + hotels, conference c
 live style images: /venue-styles tiles use the live images and slugs; cinema hub moved to the live URL /venue-styles/cinemas-and-screening-rooms; Showcase group and cinema hub use real Showcase venue photos; home mosaic = Showcase (cinemas), unusual and unique, country houses and mansions, hotels with function rooms: v1.19 /
 home groups card about brands ("Brands you know and trust"), "Why use" 04 = Sustainable events (ECOsmart and Green Tourism); listing filter "Accreditations" renamed Sustainability with Green Tourism (Accreditations table in filter-field-mapping.md): v1.20 /
 city guide T6d at /destinations/birmingham (live URL and title kept): photo hero with stats, why the city, conferences, 8 featured venues (live images), popular searches into /hire, key facts + getting there aside, FAQs (FAQPage, TouristDestination, ItemList), nearby destinations: v1.22 /
-offers everywhere: homepage lime band shows 3 offer cards (one per venue, rotated hourly, premium first); offer strips on Southampton christening and conference listings and the christening hub; rules in docs/specs/offers-placement.md; homepage "Featured venues" becomes "Recently added venues" (4 newest, one per group, New badge): v1.23
+offers everywhere: homepage lime band shows 3 offer cards (one per venue, rotated hourly, premium first); offer strips on Southampton christening and conference listings and the christening hub; rules in docs/specs/offers-placement.md; homepage "Featured venues" becomes "Recently added venues" (4 newest, one per group, New badge): v1.23 /
+"Our sites" split by company: CYE Group (ChristmasVenues, ChooseYourWedding, ChooseYourEvent) and The Mémoire Collective (Meeting Venues, PromVenues, WakeVenues): v1.24
 
 TODO (in order): per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config

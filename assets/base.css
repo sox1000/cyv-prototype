@@ -753,3 +753,6 @@ button.btn-xl{font-size:1rem}
 @media(max-width:900px){.offer-mini-grid{grid-template-columns:1fr}}
 .tile-media{position:relative}
 .new-badge{position:absolute;top:10px;left:10px;z-index:1;background:var(--accent);color:var(--ink);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:var(--radius-pill)}
+.sites-group{margin-top:20px}
+.sites-group h3{font-family:var(--font-body);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:0}
+.sites-group .sites-grid{margin-top:10px}
