@@ -27,7 +27,7 @@ blog index T8 (/blog) + article T9 (/blog/612/how-to-plan-a-christening-party) �
 offers index T10a (/venue-offers) + detail T10b (/venue-offers/details/4127/christmas-party-nights-2026) — v0.9 /
 static set: /about-us, /contact-us, /advertising (sample copy to confirm) — v1.0 /
 CYV vs Meeting Venues split: page rules doc, /room-hire results retired, corporate event types, room FAQs tied to live fields — v1.1 /
-venue styles: /venue-styles index (inspiration), cinema hub /venue-styles/cinema-private-screening-rooms, cinema venue /venues/vue-cinema-northampton (screens as rooms, party packages) + venue×occasion /venue/vue-cinema-northampton/birthday-party, product launch /hire/uk/bristol/bristol/product-launch (unusual venues + Longleat nearby) — v1.2 /
+venue styles: /venue-styles index (inspiration), cinema hub /venue-styles/cinemas-and-screening-rooms, cinema venue /venues/vue-cinema-northampton (screens as rooms, party packages) + venue×occasion /venue/vue-cinema-northampton/birthday-party, product launch /hire/uk/bristol/bristol/product-launch (unusual venues + Longleat nearby) — v1.2 /
 virtual tours /matterport-venue-virtual-tours (by style, occasion, region), groups index /groups (URL to confirm) + /group/showcase-cinemas; nav matches live menu (adds Virtual Tours, Groups, Christmasvenues.com) — v1.3 /
 destinations hub T6b at /venue-directory (decided 24 Nov 2026: keeps the live URL, replaces Map Search; Venue Search in the menu points here) — v1.4 /
 transport and areas: "Getting there" on venue detail, station/airport Near filter and card line on listings, area variant of T1 at /hire/uk/east-london/shoreditch/conference (nearby areas, other areas of London), "Popular area searches" on /venue-directory — v1.5 /
@@ -42,7 +42,8 @@ home hero: one large featured-venue photo with a caption card linking to the ven
 home hero background flat white (lime fade removed): v1.15 /
 home hero full-width photo like the live site but ONE image (no slideshow), dark fade behind the text, white labelled search panel, stats + "Featured venue" card linking to the venue ({heroFeature}): v1.16 /
 home uses live images: Red Bull Racing MK-7 hero, partner logo row under the hero (12 groups from the live slider, static, greyscale until hover), location photo tiles (London, Birmingham, Manchester, Glasgow, Cardiff, Reading) + chips, featured = venue of the month + recent venues, guides = real blog posts; live URLs noted in comments: v1.17 /
-home hero copy: "Find the right venue for every occasion" + hotels, conference centres, restaurants, bars, unusual spaces for meetings, conferences, parties, celebrations; title and meta updated; occasion tiles (home + /event-types) use the live event-type images: v1.18
+home hero copy: "Find the right venue for every occasion" + hotels, conference centres, restaurants, bars, unusual spaces for meetings, conferences, parties, celebrations; title and meta updated; occasion tiles (home + /event-types) use the live event-type images: v1.18 /
+live style images: /venue-styles tiles use the live images and slugs; cinema hub moved to the live URL /venue-styles/cinemas-and-screening-rooms; Showcase group and cinema hub use real Showcase venue photos; home mosaic = Showcase (cinemas), unusual and unique, country houses and mansions, hotels with function rooms: v1.19
 
 TODO (in order): per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
