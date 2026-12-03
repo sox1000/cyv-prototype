@@ -63,44 +63,37 @@
 </header>
 
 <main>
-  <section class="home-hero">
-    <div class="wrap">
-      <div>
+  <!-- Hero (v1.16): ONE full-width venue photo (no slideshow), dark fade behind the text, white search panel.
+       {heroFeature} = first slide of the live MainSlideshow (admin-picked, changes by season): image, venue name,
+       detail line, URL. The photo is the LCP image: eager + fetchpriority="high", sized srcset in production. -->
+  <section class="home-hero home-hero--photo">
+    <img class="hero-bg" src="https://images.cye-group.com/Assets/209522/big.webp" alt="" width="1920" height="1080" fetchpriority="high">
+    <div class="wrap hero-inner">
       <p class="eyebrow">The UK venue directory since 2004</p>
       <h1>The right room for <em>every occasion</em></h1>
       <p class="sub">Compare 20,000+ venues and function rooms<!-- {VenueCount} --> across the UK, from village halls to stadium suites. Free to search, free to enquire, and you book direct with the venue.</p>
 
       <!-- Search: live posts to the venue search. Occasion list = all 43 event types (occasion config). Guests filters by the occasion's own capacity. -->
-      <form class="search-bar search-bar--3" action="/venue-directory" method="get" aria-label="Venue search">
-        <label class="sr-only" for="hs-where">Town, city or postcode</label>
-        <input id="hs-where" name="q" type="text" placeholder="Town, city or postcode" autocomplete="address-level2">
-        <label class="sr-only" for="hs-occ">Occasion</label>
-        <select id="hs-occ" name="occasion"><option>Any occasion</option><option>Birthday party</option><option>Christening party</option><option>Christmas party</option><option>Conference</option><option>Funeral wake</option><option>Wedding reception</option></select>
-        <label class="sr-only" for="hs-guests">Guests</label>
-        <select id="hs-guests" name="guests"><option>Any size</option><option>Up to 30</option><option>30 to 60</option><option>60 to 100</option><option>100 to 200</option><option>200+</option></select>
-        <button type="submit">Search</button>
+      <form class="hero-search" action="/venue-directory" method="get" aria-label="Venue search">
+        <div class="hs-field hs-where"><label for="hs-where">Location</label><input id="hs-where" name="q" type="text" placeholder="Town, city or postcode" autocomplete="address-level2"></div>
+        <div class="hs-field"><label for="hs-occ">Occasion</label><select id="hs-occ" name="occasion"><option>Any occasion</option><option>Birthday party</option><option>Christening party</option><option>Christmas party</option><option>Conference</option><option>Funeral wake</option><option>Wedding reception</option></select></div>
+        <div class="hs-field"><label for="hs-guests">Guests</label><select id="hs-guests" name="guests"><option>Any size</option><option>Up to 30</option><option>30 to 60</option><option>60 to 100</option><option>100 to 200</option><option>200+</option></select></div>
+        <button class="hs-submit" type="submit">Search venues</button>
+        <p class="hs-popular">Popular: <a href="/venue-offers">Christmas parties</a> · <a href="/hire/uk/hampshire/southampton/conference">Conference venues</a> · <a href="/event-types/christening-party">Christening venues</a> · <a href="/venue-styles/cinema-private-screening-rooms">Private cinema hire</a></p>
       </form>
-      <p class="quick-links">Popular: <a href="/venue-offers">Christmas parties</a> · <a href="/hire/uk/hampshire/southampton/conference">Conference venues</a> · <a href="/event-types/christening-party">Christening venues</a> · <a href="/venue-styles/cinema-private-screening-rooms">Private cinema hire</a></p>
 
-      <div class="stat-row">
-        <div><b>20,000+</b> venues listed</div><!-- {VenueCount} -->
-        <div><b>200,000</b> searches a month</div><!-- {MonthlySearches}: from analytics, rounded down -->
-        <div><b>No</b> booking fees or commission</div>
+      <div class="hero-foot">
+        <div class="stat-row">
+          <div><b>20,000+</b> venues listed</div><!-- {VenueCount} -->
+          <div><b>200,000</b> searches a month</div><!-- {MonthlySearches}: from analytics, rounded down -->
+          <div><b>No</b> booking fees or commission</div>
+        </div>
+        <a class="hero-feature-card" href="/venues/hilton-bournemouth">
+          <span class="hero-feature-kicker">Featured venue</span>
+          <b>Hilton Bournemouth</b>
+          <span>12 event rooms · up to 360 guests · Bournemouth</span>
+        </a>
       </div>
-      </div>
-      <!-- Hero feature (v1.14): ONE large photo of a real venue with a caption card linking to it.
-           {heroFeature} = first slide of the live MainSlideshow (admin-picked, changes by season):
-           image, venue name, room or offer line, town, URL. Image is the LCP: eager + fetchpriority. -->
-      <figure class="hero-feature">
-        <img src="https://images.cye-group.com/Assets/209522/big.webp" alt="Hilton Bournemouth at dusk" width="1200" height="900" fetchpriority="high">
-        <figcaption>
-          <a class="hero-feature-card" href="/venues/hilton-bournemouth">
-            <span class="hero-feature-kicker">Featured venue</span>
-            <b>Hilton Bournemouth</b>
-            <span>12 event rooms · up to 360 guests · Bournemouth</span>
-          </a>
-        </figcaption>
-      </figure>
     </div>
   </section>
 

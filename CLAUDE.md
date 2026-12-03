@@ -39,7 +39,8 @@ phone listings: results first, filters after them ("Filter results" jump link, "
 homepage rebuilt: 3-field search + popular searches, occasions (8), popular locations, seasonal offer band, venue styles, featured venues, planning guides, virtual tours + groups, why CYV, our sites, FAQs; WebSite/Organization/FAQPage schema: v1.12 /
 homepage colour bands (`.hband`): white band for occasions + locations, full-width lime offer band, venue styles mosaic, pale lime guides band with a feature guide, ink and olive promo cards, ink "Why use" band with numbers: v1.13 /
 home hero: one large featured-venue photo with a caption card linking to the venue ({heroFeature} = first MainSlideshow slide), replacing the two floating photos and stat bubble; search fields use the site font: v1.14 /
-home hero background flat white (lime fade removed): v1.15
+home hero background flat white (lime fade removed): v1.15 /
+home hero full-width photo like the live site but ONE image (no slideshow), dark fade behind the text, white labelled search panel, stats + "Featured venue" card linking to the venue ({heroFeature}): v1.16
 
 TODO (in order): per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
