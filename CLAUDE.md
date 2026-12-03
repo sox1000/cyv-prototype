@@ -16,7 +16,7 @@ integration by external developers — every page converts to a Razor view.
 - Accessibility: text colours meet WCAG AA (olive text #667200/#5E6900, never the lime #C4D82E as text); links in running text underlined; focus ring = dark outline + lime halo; phone menu is <details> (no JS)
 - Performance: no JS, one font pair, eager+fetchpriority only on LCP images, lazy+dimensions everywhere else
 - Yellow .proto-note boxes explain prototype-only behaviour
-- URLs match the live .NET routes exactly (sox1000/chooseyourvenue, RouteConfigExtensions.cs + controller attributes), no trailing slashes, so launch keeps every indexed URL: /hire/{country}/{county}/{city}/{category}, /venues/{venue}, /venues/{venue}/room-hire/{room}/{id}, /venue/{venue}/{eventType}, /room-hire/{country}/{county}/{city}/{category} (retired: 301s to /hire, see docs/page-rules-cyv-mv.md), /event-types/{category}, /blog, /blog/{category}, /blog/{newsId}/{slug}, /about-us, /contact-us, /advertising, /venue-styles, /venue-offers, /venue-offers/{country}/{county}/{city}, /venue-offers/details/{id}/{seoUrl}. Blog page 2+ proposed as /blog?page={n} (live has load-more only)
+- URLs match the live .NET routes exactly (sox1000/chooseyourvenue, RouteConfigExtensions.cs + controller attributes), no trailing slashes, so launch keeps every indexed URL: /hire/{country}/{county}/{city}/{category}, /venues/{venue}, /venues/{venue}/room-hire/{room}/{id}, /venue/{venue}/{eventType}, /room-hire/{country}/{county}/{city}/{category} (retired: 301s to /hire, see docs/page-rules-cyv-mv.md), /event-types/{category}, /blog, /blog/{category}, /blog/{newsId}/{slug}, /about-us, /contact-us, /advertising, /venue-styles, /venue-offers, /venue-offers/{country}/{county}/{city}, /venue-offers/details/{id}/{seoUrl}, /destinations, /destinations/{city}. Blog page 2+ proposed as /blog?page={n} (live has load-more only)
 
 ## Build status
 DONE: home / event-types index / christening hub / venue listing (banded results,
@@ -46,7 +46,7 @@ home hero copy: "Find the right venue for every occasion" + hotels, conference c
 live style images: /venue-styles tiles use the live images and slugs; cinema hub moved to the live URL /venue-styles/cinemas-and-screening-rooms; Showcase group and cinema hub use real Showcase venue photos; home mosaic = Showcase (cinemas), unusual and unique, country houses and mansions, hotels with function rooms: v1.19 /
 home groups card about brands ("Brands you know and trust"), "Why use" 04 = Sustainable events (ECOsmart and Green Tourism); listing filter "Accreditations" renamed Sustainability with Green Tourism (Accreditations table in filter-field-mapping.md): v1.20
 
-TODO (in order): per-template integration specs
+TODO (in order): /destinations/{city} city guide template (venues by area, getting there, things to do, links into /hire) · per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
 spec, schema blocks)
 
