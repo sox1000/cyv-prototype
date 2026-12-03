@@ -88,11 +88,19 @@
         <div><b>No</b> booking fees or commission</div>
       </div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <div class="ph1"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="" width="640" height="420" fetchpriority="high"></div>
-        <div class="ph2"><img src="https://images.cye-group.com/Assets/303866/big.webp" alt="" width="640" height="420" loading="lazy"></div>
-        <div class="float-stat"><b>360</b>guests, one room</div>
-      </div>
+      <!-- Hero feature (v1.14): ONE large photo of a real venue with a caption card linking to it.
+           {heroFeature} = first slide of the live MainSlideshow (admin-picked, changes by season):
+           image, venue name, room or offer line, town, URL. Image is the LCP: eager + fetchpriority. -->
+      <figure class="hero-feature">
+        <img src="https://images.cye-group.com/Assets/209522/big.webp" alt="Hilton Bournemouth at dusk" width="1200" height="900" fetchpriority="high">
+        <figcaption>
+          <a class="hero-feature-card" href="/venues/hilton-bournemouth">
+            <span class="hero-feature-kicker">Featured venue</span>
+            <b>Hilton Bournemouth</b>
+            <span>12 event rooms · up to 360 guests · Bournemouth</span>
+          </a>
+        </figcaption>
+      </figure>
     </div>
   </section>
 

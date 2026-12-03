@@ -37,7 +37,8 @@ enquiry flow: /enquiry/new/2245 (venue, offer line), /enquiry/new/2245/room/2707
 results map: "View on map" on the Southampton christening and conference listings opens a map above the results (#map + :target, no JS; drawn stand-in for the live map provider, pins from venue lat/lng): v1.9 /
 phone listings: results first, filters after them ("Filter results" jump link, "Back to results"), Update button colour fixed: v1.11 /
 homepage rebuilt: 3-field search + popular searches, occasions (8), popular locations, seasonal offer band, venue styles, featured venues, planning guides, virtual tours + groups, why CYV, our sites, FAQs; WebSite/Organization/FAQPage schema: v1.12 /
-homepage colour bands (`.hband`): white band for occasions + locations, full-width lime offer band, venue styles mosaic, pale lime guides band with a feature guide, ink and olive promo cards, ink "Why use" band with numbers: v1.13
+homepage colour bands (`.hband`): white band for occasions + locations, full-width lime offer band, venue styles mosaic, pale lime guides band with a feature guide, ink and olive promo cards, ink "Why use" band with numbers: v1.13 /
+home hero: one large featured-venue photo with a caption card linking to the venue ({heroFeature} = first MainSlideshow slide), replacing the two floating photos and stat bubble; search fields use the site font: v1.14
 
 TODO (in order): per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
