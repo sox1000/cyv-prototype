@@ -751,3 +751,5 @@ button.btn-xl{font-size:1rem}
 .offer-strip .offer-mini-grid{margin-top:12px}
 .offer-strip h2 span{color:var(--ink-accent)}
 @media(max-width:900px){.offer-mini-grid{grid-template-columns:1fr}}
+.tile-media{position:relative}
+.new-badge{position:absolute;top:10px;left:10px;z-index:1;background:var(--accent);color:var(--ink);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:var(--radius-pill)}
