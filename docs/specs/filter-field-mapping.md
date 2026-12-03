@@ -92,3 +92,14 @@ filters. Crematoriums can be copied from WakeVenues (318 records).
 - Bedroom Facilities are not used as filters. Total Bedrooms is enough.
 - Currency: rates carry a currency (e.g. € (Euro)). Filters and cards show
   the venue's own currency; price filter bands are per country.
+
+## Sustainability filter (v1.20, 3 Dec 2026)
+
+"Accreditations" becomes **Sustainability**, broader than ECOsmart alone:
+
+| Option | CMS field | Status |
+|---|---|---|
+| Greengage ECOsmart | existing ECOsmart Venues flag | live |
+| Green Tourism | new: Accreditations table row, scheme = Green Tourism, with award level (Bronze, Silver, Gold) and expiry date | to add |
+
+Store schemes in one Accreditations table (VenueId, Scheme, Level, ExpiresOn) so more can be added (for example ISO 20121) without code changes. Show an option only when at least one venue in the results holds that scheme; hide expired awards. The card tag shows the scheme name ("ECOsmart", "Green Tourism Gold").
