@@ -756,3 +756,31 @@ button.btn-xl{font-size:1rem}
 .sites-group{margin-top:20px}
 .sites-group h3{font-family:var(--font-body);font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin:0}
 .sites-group .sites-grid{margin-top:10px}
+
+/* ============================================================
+   v1.25: Venue finding guides (launch series). Tokens only.
+   ============================================================ */
+/* Tables inside articles (budgets, lead times): two columns, so they fit a phone */
+.prose table{width:100%;border-collapse:collapse;font-size:.97rem}
+.prose caption{text-align:left;font-weight:700;padding-bottom:8px;color:var(--ink)}
+.prose th,.prose td{border-bottom:1px solid var(--line);padding:9px 12px 9px 0;text-align:left;vertical-align:top}
+.prose thead th{border-bottom:2px solid var(--accent-line);font-size:.86rem;text-transform:uppercase;letter-spacing:.05em}
+.prose tbody th{font-weight:700}
+.prose .note-small{font-size:.9rem;color:var(--ink-soft)}
+/* Room layout diagrams: screen, tables and chairs drawn from tokens */
+.layout-fig{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;max-width:340px}
+.layout-fig svg{display:block;width:100%;height:auto}
+.layout-fig .scr{fill:var(--ink-soft)}
+.layout-fig .tb{fill:var(--accent-soft);stroke:var(--ink-accent);stroke-width:1}
+.layout-fig .ch{fill:var(--ink)}
+/* Series list in the article aside */
+.series-list ol{list-style:none;counter-reset:ser}
+.series-list li{counter-increment:ser;padding:6px 0;border-bottom:1px dashed var(--line);font-size:.9rem;display:flex;gap:8px}
+.series-list li::before{content:counter(ser);flex:none;color:var(--ink-accent);font-weight:700;min-width:1.2em}
+.series-list a{color:var(--ink-soft)}
+.series-list a:hover{color:var(--ink-accent-deep)}
+.series-list li[aria-current]{font-weight:700;color:var(--ink)}
+/* "Planning help" links on listing pages */
+.planning-help{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:var(--radius);padding:14px 18px;margin:22px 0}
+.planning-help h2{font-size:1rem;margin:0}
+.planning-help a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent-line);text-underline-offset:3px;font-size:.95rem}
