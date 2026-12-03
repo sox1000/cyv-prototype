@@ -646,3 +646,5 @@ button.btn-xl{font-size:1rem}
 .search-bar input,.search-bar select{font:inherit;color:var(--ink)}
 @media(max-width:900px){.home-hero .hero-feature{display:block;aspect-ratio:16/10;margin-top:8px}}
 @media(max-width:560px){.stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:.82rem}.stat-row b{font-size:1.05rem}}
+/* v1.15 home hero: flat white, no diagonal lime fade */
+.home-hero{background:var(--card)}
