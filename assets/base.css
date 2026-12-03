@@ -648,3 +648,6 @@ button.btn-xl{font-size:1rem}
 @media(max-width:560px){.stat-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:.82rem}.stat-row b{font-size:1.05rem}}
 /* v1.15 home hero: flat white, no diagonal lime fade */
 .home-hero{background:var(--card)}
+/* no stray paper strip between the hero and the first band */
+.home-hero + .hband{margin-top:0}
+.home-hero + .hband--white{border-top:0}
