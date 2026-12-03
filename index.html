@@ -128,17 +128,19 @@
   </section>
 
   <section class="hband hband--lime">
-    <div class="wrap offer-lime">
-      <div>
-        <p class="offer-kicker">Venue offers · December</p>
-        <h2>Christmas party nights from £39 per guest</h2>
-        <p>Shared and exclusive party nights, festive lunches and January deals from venues across the UK.</p>
-        <!-- {seasonalOffer}: the season's lead offer category and lowest live price; band hidden when no live offers -->
-      </div>
-      <div class="offer-lime-actions">
+    <div class="wrap">
+      <div class="offer-lime">
+        <div>
+          <p class="offer-kicker">Venue offers · December</p>
+          <h2>Christmas party nights from £35 per guest</h2>
+          <p>Shared and exclusive party nights, festive lunches and January deals from venues across the UK.</p>
+          <!-- {seasonalOffer}: season's offer type (set in admin by month) + lowest live price of that type; band hidden when none live -->
+        </div>
         <a class="btn btn-ink btn-xl" href="/venue-offers">See all offers</a>
-        <a class="offer-lime-link" href="/venue-offers/details/4127/christmas-party-nights-2026">Hilton Bournemouth party nights from £45</a>
       </div>
+      <!-- {offerRotation}: 3 offers of the season's type, ONE per venue, rotated hourly from the pool (premium venues first,
+           then by enquiries); each shows "Featured" when the slot is paid. Rules: docs/specs/offers-placement.md -->
+      <div class="offer-mini-grid"><a class="offer-mini" href="/venue-offers/details/4127/christmas-party-nights-2026"><img src="https://images.cye-group.com/Assets/247323/thumb.webp" alt="" width="400" height="267" loading="lazy"><span class="om-body"><span class="om-title">Christmas Party Nights 2026</span><span class="om-venue">Hilton Bournemouth · Bournemouth</span><span class="om-value">From £49 per person</span><span class="om-ends">Ends 12 Dec</span></span></a><a class="offer-mini" href="/venue-offers"><img src="https://images.cye-group.com/Assets/247594/thumb.webp" alt="" width="400" height="267" loading="lazy"><span class="om-body"><span class="om-title">Christmas Party Nights</span><span class="om-venue">Holiday Inn Bolton Centre · Bolton</span><span class="om-value">From £35 per person</span></span></a><a class="offer-mini" href="/venue-offers"><img src="https://images.cye-group.com/Assets/315946/big.webp" alt="" width="400" height="267" loading="lazy"><span class="om-body"><span class="om-title">Christmas Cabaret Nights</span><span class="om-venue">Maison Cabaret · London</span><span class="om-value">Prices on request</span></span></a></div>
     </div>
   </section>
 

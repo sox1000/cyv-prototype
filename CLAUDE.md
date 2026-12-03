@@ -45,7 +45,8 @@ home uses live images: Red Bull Racing MK-7 hero, partner logo row under the her
 home hero copy: "Find the right venue for every occasion" + hotels, conference centres, restaurants, bars, unusual spaces for meetings, conferences, parties, celebrations; title and meta updated; occasion tiles (home + /event-types) use the live event-type images: v1.18 /
 live style images: /venue-styles tiles use the live images and slugs; cinema hub moved to the live URL /venue-styles/cinemas-and-screening-rooms; Showcase group and cinema hub use real Showcase venue photos; home mosaic = Showcase (cinemas), unusual and unique, country houses and mansions, hotels with function rooms: v1.19 /
 home groups card about brands ("Brands you know and trust"), "Why use" 04 = Sustainable events (ECOsmart and Green Tourism); listing filter "Accreditations" renamed Sustainability with Green Tourism (Accreditations table in filter-field-mapping.md): v1.20 /
-city guide T6d at /destinations/birmingham (live URL and title kept): photo hero with stats, why the city, conferences, 8 featured venues (live images), popular searches into /hire, key facts + getting there aside, FAQs (FAQPage, TouristDestination, ItemList), nearby destinations: v1.22
+city guide T6d at /destinations/birmingham (live URL and title kept): photo hero with stats, why the city, conferences, 8 featured venues (live images), popular searches into /hire, key facts + getting there aside, FAQs (FAQPage, TouristDestination, ItemList), nearby destinations: v1.22 /
+offers everywhere: homepage lime band shows 3 offer cards (one per venue, rotated hourly, premium first); offer strips on Southampton christening and conference listings and the christening hub; rules in docs/specs/offers-placement.md: v1.23
 
 TODO (in order): per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
@@ -61,6 +62,7 @@ specs/venue-occasion-copy.md — venue × occasion copy order: venue text, then 
 specs/wakevenues-link.md — one link from CYV wake pages to the matching WakeVenues town/county page; sitemap match, conditions
 specs/enquiries.md — live-site enquiry review (abuse, lost room/offer/package, silent failures) + enquiry and shortlist placement per page
 specs/city-guides.md — city guide content: facts from data (search, NaPTAN, ONS), AI writes prose from a fact sheet, team approves; premium venues first and labelled, link to /hire for the full list
+specs/offers-placement.md — where offers show (home, event type hubs, listings), one per venue, hourly rotation with premium weighting, Featured label, tracking
 specs/churches.md — church list for "Near your church": OpenStreetMap (ODbL), Poi table Type church, quarterly refresh
 specs/transport-and-areas.md — NaPTAN POI table, nearest station/metro/airport rules (airports corporate only), area pages under city subdivisions, phase-2 station/airport pages
 room-tree-eligibility-43-occasions.md — SUPERSEDED by page-rules-cyv-mv.md (/room-hire results retired)
