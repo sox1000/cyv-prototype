@@ -1,16 +1,26 @@
 <!DOCTYPE html>
-<!-- T7 HOME — prototype exemplar. {braced} values = data slots for Razor. -->
+<!-- T7 HOME (v1.12): prototype exemplar. {braced} values = data slots for Razor. -->
 <html lang="en-GB">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="index,follow">
-<title>Venue Hire UK — Compare 20,000+ Venues &amp; Function Rooms | ChooseYourVenue</title>
-<meta name="description" content="Find and compare venues for any occasion — birthdays, conferences, christenings, weddings and more. 20,000+ UK venues, free to enquire, book direct.">
+<title>Venue Hire UK: Compare 20,000+ Venues &amp; Function Rooms | ChooseYourVenue</title>
+<meta name="description" content="Find and compare venues for any occasion: birthdays, conferences, christenings, weddings and more. 20,000+ UK venues, free to enquire, book direct.">
 <link rel="canonical" href="https://www.chooseyourvenue.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/tokens-cyv.css"><!-- swap to tokens-christmas.css to preview brand skinning -->
 <link rel="stylesheet" href="/assets/base.css">
+<!-- Schema: WebSite (SearchAction), Organization, FAQPage (matches the FAQs on the page) -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://www.chooseyourvenue.com/#website","url":"https://www.chooseyourvenue.com/","name":"ChooseYourVenue","potentialAction":{"@type":"SearchAction","target":"https://www.chooseyourvenue.com/venue-directory?q={search_term_string}","query-input":"required name=search_term_string"}},
+{"@type":"Organization","@id":"https://www.chooseyourvenue.com/#org","name":"ChooseYourVenue","url":"https://www.chooseyourvenue.com/","logo":"https://www.chooseyourvenue.com/assets/logo.svg","parentOrganization":{"@type":"Organization","name":"CYE Group"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Is it free to use ChooseYourVenue?","acceptedAnswer":{"@type":"Answer","text":"Yes. Searching and enquiring are free, and you book and pay the venue directly. There are no booking fees."}},
+{"@type":"Question","name":"How do I enquire with a venue?","acceptedAnswer":{"@type":"Answer","text":"Use Send enquiry on any venue, room, offer or package. To ask several venues at once, add them to your shortlist and send one enquiry."}},
+{"@type":"Question","name":"How quickly will a venue reply?","acceptedAnswer":{"@type":"Answer","text":"Most venues reply within one working day. Your enquiry goes straight to their events team."}},
+{"@type":"Question","name":"How do I list my venue?","acceptedAnswer":{"@type":"Answer","text":"See advertising with us or contact the team."}}]}
+]}</script>
 </head>
 <body>
 
@@ -56,31 +66,31 @@
   <section class="home-hero">
     <div class="wrap">
       <div>
-      <p class="eyebrow">The UK venue directory</p>
+      <p class="eyebrow">The UK venue directory since 2004</p>
       <h1>The right room for <em>every occasion</em></h1>
-      <p class="sub">Compare 20,000+ venues and function rooms<!-- {VenueCount} --> across the UK — from village halls to stadium suites. Free to search, free to enquire, book direct.</p>
+      <p class="sub">Compare 20,000+ venues and function rooms<!-- {VenueCount} --> across the UK, from village halls to stadium suites. Free to search, free to enquire, and you book direct with the venue.</p>
 
-      <form class="search-bar" action="#" aria-label="Venue search">
-        <input type="text" placeholder="Town, city or postcode" aria-label="Location">
-        <select aria-label="Occasion">
-          <option>Any occasion</option>
-          <option>Birthday party</option>
-          <option selected>Christening party</option>
-          <option>Conference</option>
-          <option>Wedding reception</option>
-        </select>
+      <!-- Search: live posts to the venue search. Occasion list = all 43 event types (occasion config). Guests filters by the occasion's own capacity. -->
+      <form class="search-bar search-bar--3" action="/venue-directory" method="get" aria-label="Venue search">
+        <label class="sr-only" for="hs-where">Town, city or postcode</label>
+        <input id="hs-where" name="q" type="text" placeholder="Town, city or postcode" autocomplete="address-level2">
+        <label class="sr-only" for="hs-occ">Occasion</label>
+        <select id="hs-occ" name="occasion"><option>Any occasion</option><option>Birthday party</option><option>Christening party</option><option>Christmas party</option><option>Conference</option><option>Funeral wake</option><option>Wedding reception</option></select>
+        <label class="sr-only" for="hs-guests">Guests</label>
+        <select id="hs-guests" name="guests"><option>Any size</option><option>Up to 30</option><option>30 to 60</option><option>60 to 100</option><option>100 to 200</option><option>200+</option></select>
         <button type="submit">Search</button>
       </form>
+      <p class="quick-links">Popular: <a href="/venue-offers">Christmas parties</a> · <a href="/hire/uk/hampshire/southampton/conference">Conference venues</a> · <a href="/event-types/christening-party">Christening venues</a> · <a href="/venue-styles/cinema-private-screening-rooms">Private cinema hire</a></p>
 
       <div class="stat-row">
         <div><b>20,000+</b> venues listed</div><!-- {VenueCount} -->
-        <div><b>43</b> occasion types</div>
-        <div><b>100%</b> free to enquire</div>
+        <div><b>200,000</b> searches a month</div><!-- {MonthlySearches}: from analytics, rounded down -->
+        <div><b>No</b> booking fees or commission</div>
       </div>
       </div>
       <div class="hero-visual" aria-hidden="true">
-        <div class="ph1"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="" loading="lazy"></div>
-        <div class="ph2"><img src="https://images.cye-group.com/Assets/303866/big.webp" alt="" loading="lazy"></div>
+        <div class="ph1"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="" width="640" height="420" fetchpriority="high"></div>
+        <div class="ph2"><img src="https://images.cye-group.com/Assets/303866/big.webp" alt="" width="640" height="420" loading="lazy"></div>
         <div class="float-stat"><b>360</b>guests, one room</div>
       </div>
     </div>
@@ -88,48 +98,133 @@
 
   <section class="section">
     <div class="wrap">
-      <h2>Browse by <span>occasion</span></h2>
-      <p>Every event asks different questions of a venue — start from yours.</p>
-      <div class="card-grid-4">
-        <a class="tile-card" href="/event-types/christening-party">
-          <div class="tile-media"><img src="https://images.cye-group.com/Assets/64093/big.webp" alt="" loading="lazy"></div>
-          <div class="tile-body"><div class="t">Christening Party</div><div class="c">1,940 venues</div><!-- {Count} --></div>
-        </a>
-        <a class="tile-card" href="#"><div class="tile-media"><img src="https://images.cye-group.com/Assets/247323/thumb.webp" alt="" loading="lazy"></div><div class="tile-body"><div class="t">Birthday Party</div><div class="c">2,140 venues</div><!-- {Count} --></div></a>
-        <a class="tile-card" href="#"><div class="tile-media"><img src="https://images.cye-group.com/Assets/247594/thumb.webp" alt="" loading="lazy"></div><div class="tile-body"><div class="t">Conference</div><div class="c">3,860 venues</div><!-- {Count} --></div></a>
-        <a class="tile-card" href="/event-types"><div class="tile-media"></div><div class="tile-body"><div class="t">All 43 occasions →</div><div class="c">Browse the full list</div></div></a>
+      <div class="section-head">
+        <div><h2>Browse by <span>occasion</span></h2>
+        <p>Every event asks different questions of a venue, so start from yours.</p></div>
+        <a class="see-all" href="/event-types">All event types <span aria-hidden="true">→</span></a>
+      </div>
+      <!-- {occasions}: top 7 by search volume this season, then "All 43". December: Christmas party moves first. -->
+      <div class="card-grid-4"><a class="tile-card" href="/event-types/christening-party"><div class="tile-media"><img src="https://images.cye-group.com/Assets/64093/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Christening Party</div><div class="c">1,940 venues</div></div></a><a class="tile-card" href="/event-types"><div class="tile-media"><img src="https://images.cye-group.com/Assets/247323/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Birthday Party</div><div class="c">2,140 venues</div></div></a><a class="tile-card" href="/hire/uk/hampshire/southampton/conference"><div class="tile-media"><img src="https://images.cye-group.com/Assets/247594/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Conference</div><div class="c">3,860 venues</div></div></a><a class="tile-card" href="/venue-offers"><div class="tile-media"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Christmas Party</div><div class="c">2,610 venues</div></div></a><a class="tile-card" href="/hire/uk/hampshire/southampton/funeral-wake"><div class="tile-media"><img src="https://images.cye-group.com/Assets/303866/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Funeral Wake</div><div class="c">1,320 venues</div></div></a><a class="tile-card" href="/event-types"><div class="tile-media"><img src="https://images.cye-group.com/Assets/64093/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Wedding Reception</div><div class="c">2,980 venues</div></div></a><a class="tile-card" href="/hire/uk/bristol/bristol/product-launch"><div class="tile-media"><img src="https://images.cye-group.com/Assets/247594/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Product Launch</div><div class="c">890 venues</div></div></a><a class="tile-card" href="/event-types"><div class="tile-media"></div><div class="tile-body"><div class="t">All 43 occasions <span aria-hidden="true">→</span></div><div class="c">Browse the full list</div></div></a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2>Popular <span>locations</span></h2>
+        <p>Jump straight to venues in the most-searched towns and cities.</p></div>
+        <a class="see-all" href="/venue-directory">Every town and city <span aria-hidden="true">→</span></a>
+      </div>
+      <!-- {popularLocations}: by Search Console impressions, max 12 -->
+      <div class="chip-row"><a class="chip" href="/venue-directory">London</a><a class="chip" href="/venue-directory">Birmingham</a><a class="chip" href="/venue-directory">Manchester</a><a class="chip" href="/venue-directory">Leeds</a><a class="chip" href="/venue-directory">Bristol</a><a class="chip" href="/venue-directory">Glasgow</a><a class="chip" href="/venue-directory">Edinburgh</a><a class="chip" href="/venue-directory">Liverpool</a><a class="chip" href="/venue-directory">Newcastle</a><a class="chip" href="/hire/uk/hampshire/southampton/christening-party">Southampton</a><a class="chip" href="/venue-directory">Cardiff</a><a class="chip" href="/venue-directory">Nottingham</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <a class="offer-band" href="/venue-offers">
+        <div>
+          <p class="eyebrow">Venue offers · December</p>
+          <h2>Christmas party nights from £39 per guest</h2>
+          <p>Shared and exclusive party nights, festive lunches and January deals from venues across the UK.</p>
+          <!-- {seasonalOffer}: the season's lead offer category and lowest live price; hidden when no live offers -->
+        </div>
+        <span class="btn btn-solid btn-xl">See all offers</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2>Venue <span>styles</span></h2>
+        <p>Not sure what kind of place? Start from the setting.</p></div>
+        <a class="see-all" href="/venue-styles">All venue styles <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="card-grid-4"><a class="tile-card" href="/venue-styles/cinema-private-screening-rooms"><div class="tile-media"><img src="https://images.cye-group.com/Assets/58061/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Cinemas and screening rooms</div><div class="c">Private screens for parties and launches</div></div></a><a class="tile-card" href="/hire/uk/bristol/bristol/product-launch"><div class="tile-media"><img src="https://images.cye-group.com/Assets/247594/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Unusual venues</div><div class="c">Warehouses, galleries and attractions</div></div></a><a class="tile-card" href="/venue-styles"><div class="tile-media"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Country houses</div><div class="c">Grounds, gardens and private dining</div></div></a><a class="tile-card" href="/venue-styles"><div class="tile-media"><img src="https://images.cye-group.com/Assets/303866/big.webp" alt="" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Waterside venues</div><div class="c">Marinas, riversides and the coast</div></div></a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2>Featured <span>venues</span></h2>
+        <p>Hand-picked this month.</p></div>
+        <a class="see-all" href="/venue-directory">Search all venues <span aria-hidden="true">→</span></a>
+      </div>
+      <!-- {featuredVenues}: paid featured slots first, then most recent (replaces live "Most Recent Venues") -->
+      <div class="card-grid-3"><a class="tile-card" href="/venues/hilton-bournemouth"><div class="tile-media"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="Hilton Bournemouth" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Hilton Bournemouth</div><div class="c">Bournemouth · 12 rooms · up to 360 guests</div></div></a><a class="tile-card" href="/venues/vue-cinema-northampton"><div class="tile-media"><img src="https://images.cye-group.com/Assets/58061/big.webp" alt="Vue Cinema Northampton" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Vue Cinema Northampton</div><div class="c">Northampton · 9 screens · up to 310 seats</div></div></a><a class="tile-card" href="/hire/uk/hampshire/southampton/christening-party"><div class="tile-media"><img src="https://images.cye-group.com/Assets/303866/big.webp" alt="Harbour Hotel Southampton" width="640" height="420" loading="lazy"></div><div class="tile-body"><div class="t">Harbour Hotel Southampton</div><div class="c">Ocean Village · up to 350 guests</div></div></a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div><h2>Planning <span>guides</span></h2>
+        <p>Practical advice from the CYV team, from first ideas to the day itself.</p></div>
+        <a class="see-all" href="/blog">All guides and news <span aria-hidden="true">→</span></a>
+      </div>
+      <!-- {guides}: 4 newest from /blog, one per category where possible -->
+      <div class="guide-grid"><a class="guide-card" href="/blog/612/how-to-plan-a-christening-party"><p class="guide-cat">Christenings</p><h3>How to plan a christening party</h3><p>Timings, food, guest numbers and finding a room near the church.</p><span class="guide-more">Read the guide <span aria-hidden="true">→</span></span></a><a class="guide-card" href="/blog"><p class="guide-cat">Christmas</p><h3>Christmas party planning: a month-by-month guide</h3><p>When to book, shared or exclusive nights, and what a per-head price includes.</p><span class="guide-more">Read the guide <span aria-hidden="true">→</span></span></a><a class="guide-card" href="/blog"><p class="guide-cat">Conferences</p><h3>How to choose a conference venue</h3><p>Day delegate rates, room layouts, AV and getting there by train.</p><span class="guide-more">Read the guide <span aria-hidden="true">→</span></span></a><a class="guide-card" href="/blog"><p class="guide-cat">Birthdays</p><h3>Milestone birthday party ideas</h3><p>From private dining for 20 to a full function room for 200.</p><span class="guide-more">Read the guide <span aria-hidden="true">→</span></span></a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap two-promos">
+      <a class="promo-card" href="/matterport-venue-virtual-tours">
+        <p class="eyebrow">Virtual tours</p>
+        <h2>Walk round before you visit</h2>
+        <p>Explore rooms in 3D with Matterport tours, by style, occasion or region.</p>
+        <span class="guide-more">Browse virtual tours <span aria-hidden="true">→</span></span>
+      </a>
+      <a class="promo-card" href="/groups">
+        <p class="eyebrow">Venue groups</p>
+        <h2>One enquiry, a whole group</h2>
+        <p>Hotel and cinema groups with venues across the country, such as Showcase Cinemas.</p>
+        <span class="guide-more">See venue groups <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Why use <span>ChooseYourVenue</span></h2>
+      <div class="why-grid">
+        <div><h3>Free to enquire</h3><p>Search and send enquiries at no cost. Venues reply to you directly.</p></div>
+        <div><h3>No booking fees</h3><p>You book with the venue and pay them. We never add commission.</p></div>
+        <div><h3>Real details first</h3><p>Capacities for your occasion, prices per head and room layouts on every listing.</p></div>
+        <div><h3>ECOsmart venues</h3><p>Filter for venues with Greengage accreditation for more sustainable events.</p></div>
       </div>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
-      <h2>Featured <span>venues</span></h2>
-      <p>A taste of what's listed — hand-picked this month.</p>
-      <div class="card-grid-3">
-        <a class="tile-card" href="/venues/hilton-bournemouth">
-          <div class="tile-media"><img src="https://images.cye-group.com/Assets/209522/big.webp" alt="Hilton Bournemouth" loading="lazy"></div>
-          <div class="tile-body"><div class="t">Hilton Bournemouth</div><div class="c">Bournemouth · 12 rooms · up to 306 guests</div></div>
-        </a>
-        <a class="tile-card" href="/hire/uk/hampshire/southampton/christening-party">
-          <div class="tile-media"><img src="https://images.cye-group.com/Assets/64093/big.webp" alt="New Place Hotel, Southampton" loading="lazy"></div>
-          <div class="tile-body"><div class="t">New Place Hotel</div><div class="c">Southampton · up to 150 guests</div></div>
-        </a>
-        <a class="tile-card" href="/hire/uk/hampshire/southampton/christening-party">
-          <div class="tile-media"><img src="https://images.cye-group.com/Assets/303866/big.webp" alt="Harbour Hotel Southampton" loading="lazy"></div>
-          <div class="tile-body"><div class="t">Harbour Hotel Southampton</div><div class="c">Ocean Village · up to 350 guests</div></div>
-        </a>
+      <h2>Our <span>sites</span></h2>
+      <p>Part of CYE Group. Each site is built around one kind of event.</p>
+      <div class="sites-grid">
+        <a href="https://www.christmasvenues.com"><b>ChristmasVenues.com</b><span>Christmas party nights and venues</span></a>
+        <a href="https://www.wakevenues.co.uk"><b>WakeVenues</b><span>Venues for funeral receptions</span></a>
+        <a href="https://www.meeting-venues.com"><b>Meeting Venues</b><span>Meeting rooms and day rates, launching 2027</span></a>
       </div>
     </div>
   </section>
 
-  <div class="wrap"><p class="proto-note"><strong>Prototype note:</strong> in production every card links to its own page; here, links resolve to the exemplar journey (Southampton christening → Hilton Bournemouth → Phoxtrott Ballroom). Swap the tokens stylesheet in the &lt;head&gt; to preview the christmasvenues skin.</p></div>
+  <section class="faq">
+    <div class="wrap">
+      <h2>Questions about <span>ChooseYourVenue</span></h2>
+      <details><summary>Is it free to use ChooseYourVenue?</summary><div class="answer"><p>Yes. Searching and enquiring are free, and you book and pay the venue directly. There are no booking fees.</p></div></details>
+      <details><summary>How do I enquire with a venue?</summary><div class="answer"><p>Use <strong>Send enquiry</strong> on any venue, room, offer or package. To ask several venues at once, add them to your <a href="/shortlist">shortlist</a> and send one enquiry.</p></div></details>
+      <details><summary>How quickly will a venue reply?</summary><div class="answer"><p>Most venues reply within one working day. Your enquiry goes straight to their events team.</p></div></details>
+      <details><summary>How do I list my venue?</summary><div class="answer"><p>See <a href="/advertising">advertising with us</a> or <a href="/contact-us">contact the team</a>.</p></div></details>
+    </div>
+  </section>
 
   <section class="advertise">
     <div class="wrap">
       <h2>Do you have a venue to <em>fill</em>?</h2>
-      <p>List your function room, hall or event space and reach thousands of event planners every month.</p>
-      <a class="btn btn-solid btn-xl" href="#">Find out more</a>
+      <p>List your function room, hall or event space and reach the planners searching CYV every month. Enquiries come straight to you, with no commission.</p>
+      <a class="btn btn-solid btn-xl" href="/advertising">Find out more</a>
       <a class="btn btn-ghost btn-xl" href="/contact-us">Contact us</a>
     </div>
   </section>
