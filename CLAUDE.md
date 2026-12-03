@@ -43,7 +43,8 @@ home hero background flat white (lime fade removed): v1.15 /
 home hero full-width photo like the live site but ONE image (no slideshow), dark fade behind the text, white labelled search panel, stats + "Featured venue" card linking to the venue ({heroFeature}): v1.16 /
 home uses live images: Red Bull Racing MK-7 hero, partner logo row under the hero (12 groups from the live slider, static, greyscale until hover), location photo tiles (London, Birmingham, Manchester, Glasgow, Cardiff, Reading) + chips, featured = venue of the month + recent venues, guides = real blog posts; live URLs noted in comments: v1.17 /
 home hero copy: "Find the right venue for every occasion" + hotels, conference centres, restaurants, bars, unusual spaces for meetings, conferences, parties, celebrations; title and meta updated; occasion tiles (home + /event-types) use the live event-type images: v1.18 /
-live style images: /venue-styles tiles use the live images and slugs; cinema hub moved to the live URL /venue-styles/cinemas-and-screening-rooms; Showcase group and cinema hub use real Showcase venue photos; home mosaic = Showcase (cinemas), unusual and unique, country houses and mansions, hotels with function rooms: v1.19
+live style images: /venue-styles tiles use the live images and slugs; cinema hub moved to the live URL /venue-styles/cinemas-and-screening-rooms; Showcase group and cinema hub use real Showcase venue photos; home mosaic = Showcase (cinemas), unusual and unique, country houses and mansions, hotels with function rooms: v1.19 /
+home groups card about brands ("Brands you know and trust"), "Why use" 04 = Sustainable events (ECOsmart and Green Tourism); listing filter "Accreditations" renamed Sustainability with Green Tourism (Accreditations table in filter-field-mapping.md): v1.20
 
 TODO (in order): per-template integration specs
 into docs/specs/ (fields consumed, conditionals, ES queries per docs/occasion-config
