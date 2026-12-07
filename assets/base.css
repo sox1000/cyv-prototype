@@ -219,12 +219,16 @@ h1 em{font-style:normal;color:var(--ink-accent)}
 /* ---------- Footer ---------- */
 .site-footer{background:var(--footer-bg);color:var(--footer-ink);padding:44px 0 30px;font-size:.9rem;margin-top:72px}
 .advertise + .site-footer{margin-top:0}
-.site-footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+.site-footer .wrap{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:32px}
+@media(max-width:1020px){.site-footer .wrap{grid-template-columns:repeat(2,1fr)}.site-footer .footer-brand{grid-column:1 / -1}}
 .site-footer h2{color:#fff;font-size:.95rem;margin-bottom:12px;font-family:var(--font-body);text-transform:uppercase;letter-spacing:.06em}
 .site-footer a{color:var(--footer-ink);display:block;padding:3px 0}
 .site-footer a:hover{color:var(--accent)}
+.site-footer .legal{display:block}
 .legal{border-top:1px solid rgba(255,255,255,.09);margin-top:34px;padding-top:18px;text-align:center;font-size:.8rem;opacity:.75}
-@media(max-width:760px){.site-footer .wrap{grid-template-columns:1fr}}
+@media(max-width:340px){.site-footer .wrap{grid-template-columns:1fr}}
+/* Footer logo: "your" in lime on the dark footer (olive is too dark here) */
+.site-footer .logo span{color:var(--accent)}
 
 /* ---------- Prototype-only helpers ---------- */
 .proto-note{background:#FFF6D9;border:1px dashed #E3C95A;color:#6B5A12;border-radius:8px;padding:10px 14px;font-size:.83rem;margin:14px 0}
