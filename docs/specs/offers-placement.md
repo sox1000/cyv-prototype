@@ -52,3 +52,11 @@ within 14 days) `{OfferUrl}` = `/venue-offers/details/{id}/{seoUrl}`.
 
 Prototype: homepage band, `/hire/uk/hampshire/southampton/christening-party`,
 `/hire/uk/hampshire/southampton/conference`, `/event-types/christening-party`.
+
+## Every offer card links to its own offer page (v1.30)
+
+Offer cards on the home page, event type hubs and listings link to the
+offer's detail page, `/venue-offers/details/{OfferId}/{OfferSeoUrl}`, never
+to the offers index. "All offers in {Place}" links to the place's offers
+listing. Enquire buttons carry `?offer={OfferId}` so the venue sees which
+offer was asked about.
