@@ -107,6 +107,85 @@ rooms near me" (about 290 clicks) are party searches, and they stay with CYV.
   (e.g. `funeral-wake`, `birthday-party`, `bars-and-pubs`). Lower-case the
   target (`/Hotels` becomes `/hotels`).
 
+## Birthday milestones (18th, 21st, 30th ... 100th)
+
+Agreed with Ben, 12 Dec 2026, from Search Console (3 months to 12 Dec
+2026, top 1,000 queries and pages).
+
+### What the data shows
+- Birthday searches: 21,180 impressions, 327 clicks. Only 9% name an age
+  (1,962 impressions), and half of those are 18ths (1,055). 21st 255,
+  40th 220, 50th 171, 30th 127, 16th 48, 60th and older about 50 together.
+- Birthday results pages earned about 1,900 clicks, almost all on the
+  main `/hire/.../birthday-party` pages. Only five city milestone pages
+  reached the top 1,000 (Dubai 18th, 21st and 40th, Lincoln 18th,
+  Cramlington 18th), under 900 impressions between them.
+- The blog posts on planning a 30th, 50th and 70th rank at about
+  position 5, so national content per age works; city pages per age do not.
+- Anniversary, engagement and retirement pages and searches do not reach
+  the top 1,000. No sub-pages for them for now. Christmas sub-types
+  (office party, party nights) belong to ChristmasVenues.com.
+
+### Rules
+The city milestone URLs stay as they are on the live site:
+`/hire/{country}/{county}/{city}/birthday-party/{nth}-birthday-party`.
+Each is one of three states, set by the policy engine:
+
+| State | When | What the page does |
+|---|---|---|
+| Indexed | 18th, and 21st in the largest cities, where the page has impressions in Search Console and at least 5 venues have ticked that age | 200, `index,follow`, canonical self, its own intro (what suits that age), in the sitemap |
+| Filter view | Every other age and city | 200, `index,follow`, **canonical to the city birthday page**, results filtered to that age, not in the sitemap, not linked from link lists |
+| Redirect | No venue in the city has ticked that age | 301 to the city birthday page |
+
+- Do not combine `noindex` with a canonical to another page; Google treats
+  them as conflicting signals. Filter views use the canonical alone.
+- National pages, one per age (18th to 100th), stay indexed with their own
+  copy on what suits that age, and link to the matching blog post. Keep the
+  live URL for them.
+- On the city birthday page, the ages show as **filter chips** (see the
+  prototype `/hire/uk/hampshire/southampton/birthday-party`), not as a
+  "Top searches" list of links. A chip for an indexed age links to its
+  page; the others apply the filter in place.
+- The age options come from the CMS field Venue Caters For > Birthday
+  Party dropdown, so filter values always match what venues ticked. One
+  list everywhere: 16th, 18th, 21st, 30th, 40th, 50th, 60th, 70th, 80th,
+  90th, 100th. (Replaces the two different lists in
+  occasion-config-filter-registry-spec.md.)
+- Review the indexed set every quarter from Search Console: an age and city
+  with steady impressions moves up to Indexed; one with none for two
+  quarters drops to Filter view.
+
+### Live bug to fix now
+The Southampton birthday page shows a block headed "Top Searches for
+Funeral Wake in Birmingham". The heading takes the wrong occasion and the
+wrong city. Until the chips replace it, the heading must use the page's own
+occasion and city.
+
+## Location links: event type, county, town
+
+Agreed with Ben, 12 Dec 2026. Every occasion has a complete path down and
+back up, so Google can crawl every indexed page and visitors can widen or
+narrow the area.
+
+| Page | Links down | Links up |
+|---|---|---|
+| Event type hub `/event-types/{occasion}` | "{Occasion} venues by county": every county with an indexed county page, grouped under region headings, with venue counts; plus popular towns | Event types index |
+| County `/hire/{country}/{county}/{occasion}` | "{Occasion} venues by town in {County}": every town with an indexed town page, with counts | Breadcrumb to the hub; "nearby counties"; "All counties" (hub, #by-county) |
+| Town `/hire/{country}/{county}/{city}/{occasion}` | Area pages where they exist (transport-and-areas.md) | Breadcrumb to county and hub; "All of {County}"; nearby towns |
+
+- **Regions are headings, not pages.** The live URLs go country, county,
+  town, with no region level. Region pages would be another set of thin
+  pages, so regions only group the county list on the hub.
+- **Only indexed pages are linked** (policy engine Status = indexed). Towns
+  below the threshold are not linked; their venues still appear in the
+  county results.
+- Counts are venues for that occasion in that place, from the same query
+  as the results.
+- Every breadcrumb level links (the live Hampshire link was empty).
+- Prototype: `/event-types/christening-party#by-county`,
+  `/hire/uk/hampshire/christening-party`, and the Southampton christening
+  page linking back up.
+
 ## International
 
 CYV is a global directory, but almost every paying venue is in the UK, and
@@ -127,4 +206,6 @@ the plan is to grow the network abroad.
 - No internal link points to a `/room-hire/` results URL.
 - Every room page links to its venue page.
 - Sitemap holds venue results, venue pages, room pages, indexed venue ×
-  occasion pages and live offers only.
+  occasion pages, indexed birthday milestone pages and live offers only.
+- Birthday milestone filter views carry a canonical to the city birthday
+  page and are not in the sitemap.

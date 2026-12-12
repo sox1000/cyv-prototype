@@ -114,10 +114,31 @@
         <button class="btn btn-solid" type="submit">Search venues</button>
       </form>
       <ul class="route-list">
-        <li><a href="/venue-directory">Browse by area <span>Every town and city with christening venues</span></a></li>
+        <li><a href="#by-county">Browse by county <span>Every county with christening venues</span></a></li>
         <li><a href="/venue-styles">Venues with outdoor space <span>Gardens and terraces for summer christenings</span></a></li>
       </ul>
     </aside>
+  </section>
+
+  <!-- Venues by county (v1.28). {countyLinks}: every county with an INDEXED county page for this occasion
+       (policy engine Status='indexed', 5+ venues), grouped by {Region} for reading only: regions are headings,
+       not pages, as the live URLs have no region level. Count = venues for this occasion in the county.
+       Link: /hire/{country}/{county}/{occasion}. Countries other than the UK follow below the UK when indexed. -->
+  <section class="section" aria-labelledby="by-county">
+    <h2 id="by-county">Christening venues <span>by county</span></h2>
+    <p class="intro" style="margin-top:8px">Choose a county to see its christening venues and the towns within it.</p>
+    <div class="area-index">
+      <div><h3>South East</h3><ul><li><a href="#">Berkshire</a><span>58</span></li><li><a href="#">Buckinghamshire</a><span>41</span></li><li><a href="#">East Sussex</a><span>37</span></li><li><a href="/hire/uk/hampshire/christening-party">Hampshire</a><span>96</span></li><li><a href="#">Kent</a><span>88</span></li><li><a href="#">Oxfordshire</a><span>44</span></li><li><a href="#">Surrey</a><span>73</span></li><li><a href="#">West Sussex</a><span>49</span></li></ul></div>
+      <div><h3>South West</h3><ul><li><a href="#">Bristol</a><span>39</span></li><li><a href="#">Cornwall</a><span>31</span></li><li><a href="#">Devon</a><span>52</span></li><li><a href="#">Dorset</a><span>46</span></li><li><a href="#">Gloucestershire</a><span>38</span></li><li><a href="#">Somerset</a><span>34</span></li><li><a href="#">Wiltshire</a><span>29</span></li></ul></div>
+      <div><h3>London</h3><ul><li><a href="#">Central London</a><span>64</span></li><li><a href="#">East London</a><span>28</span></li><li><a href="#">North London</a><span>33</span></li><li><a href="#">South London</a><span>30</span></li><li><a href="#">West London</a><span>36</span></li></ul></div>
+      <div><h3>East of England</h3><ul><li><a href="#">Bedfordshire</a><span>18</span></li><li><a href="#">Cambridgeshire</a><span>27</span></li><li><a href="#">Essex</a><span>61</span></li><li><a href="#">Hertfordshire</a><span>43</span></li><li><a href="#">Norfolk</a><span>35</span></li><li><a href="#">Suffolk</a><span>26</span></li></ul></div>
+      <div><h3>Midlands</h3><ul><li><a href="#">Derbyshire</a><span>29</span></li><li><a href="#">Leicestershire</a><span>31</span></li><li><a href="#">Northamptonshire</a><span>24</span></li><li><a href="#">Nottinghamshire</a><span>33</span></li><li><a href="#">Staffordshire</a><span>27</span></li><li><a href="#">Warwickshire</a><span>32</span></li><li><a href="#">West Midlands</a><span>57</span></li><li><a href="#">Worcestershire</a><span>21</span></li></ul></div>
+      <div><h3>North West</h3><ul><li><a href="#">Cheshire</a><span>42</span></li><li><a href="#">Cumbria</a><span>19</span></li><li><a href="#">Greater Manchester</a><span>54</span></li><li><a href="#">Lancashire</a><span>38</span></li><li><a href="#">Merseyside</a><span>36</span></li></ul></div>
+      <div><h3>North East and Yorkshire</h3><ul><li><a href="#">County Durham</a><span>17</span></li><li><a href="#">North Yorkshire</a><span>39</span></li><li><a href="#">South Yorkshire</a><span>23</span></li><li><a href="#">Tyne and Wear</a><span>26</span></li><li><a href="#">West Yorkshire</a><span>44</span></li></ul></div>
+      <div><h3>Scotland</h3><ul><li><a href="#">Edinburgh</a><span>22</span></li><li><a href="#">Glasgow</a><span>25</span></li><li><a href="#">Aberdeenshire</a><span>9</span></li><li><a href="#">Fife</a><span>8</span></li></ul></div>
+      <div><h3>Wales</h3><ul><li><a href="#">Cardiff</a><span>19</span></li><li><a href="#">Swansea</a><span>8</span></li><li><a href="#">Monmouthshire</a><span>7</span></li></ul></div>
+      <div><h3>Northern Ireland</h3><ul><li><a href="#">County Antrim</a><span>14</span></li><li><a href="#">County Down</a><span>9</span></li></ul></div>
+    </div>
   </section>
 
   <section class="section">
