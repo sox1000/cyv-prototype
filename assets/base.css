@@ -788,3 +788,11 @@ button.btn-xl{font-size:1rem}
 .planning-help{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:var(--radius);padding:14px 18px;margin:22px 0}
 .planning-help h2{font-size:1rem;margin:0}
 .planning-help a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent-line);text-underline-offset:3px;font-size:.95rem}
+/* Venues by county (v1.28): counties grouped under region headings on event type hubs.
+   Regions are headings only, not pages (the live URLs have no region level). */
+.area-index{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px 28px;margin-top:18px}
+.area-index h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-soft);margin:0 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.area-index ul{list-style:none;margin:0;padding:0}
+.area-index li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.95rem}
+.area-index li a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent-line);text-underline-offset:3px}
+.area-index li span{color:var(--ink-soft);font-size:.85rem;white-space:nowrap}

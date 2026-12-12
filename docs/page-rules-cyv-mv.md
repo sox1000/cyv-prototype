@@ -161,6 +161,31 @@ Funeral Wake in Birmingham". The heading takes the wrong occasion and the
 wrong city. Until the chips replace it, the heading must use the page's own
 occasion and city.
 
+## Location links: event type, county, town
+
+Agreed with Ben, 12 Dec 2026. Every occasion has a complete path down and
+back up, so Google can crawl every indexed page and visitors can widen or
+narrow the area.
+
+| Page | Links down | Links up |
+|---|---|---|
+| Event type hub `/event-types/{occasion}` | "{Occasion} venues by county": every county with an indexed county page, grouped under region headings, with venue counts; plus popular towns | Event types index |
+| County `/hire/{country}/{county}/{occasion}` | "{Occasion} venues by town in {County}": every town with an indexed town page, with counts | Breadcrumb to the hub; "nearby counties"; "All counties" (hub, #by-county) |
+| Town `/hire/{country}/{county}/{city}/{occasion}` | Area pages where they exist (transport-and-areas.md) | Breadcrumb to county and hub; "All of {County}"; nearby towns |
+
+- **Regions are headings, not pages.** The live URLs go country, county,
+  town, with no region level. Region pages would be another set of thin
+  pages, so regions only group the county list on the hub.
+- **Only indexed pages are linked** (policy engine Status = indexed). Towns
+  below the threshold are not linked; their venues still appear in the
+  county results.
+- Counts are venues for that occasion in that place, from the same query
+  as the results.
+- Every breadcrumb level links (the live Hampshire link was empty).
+- Prototype: `/event-types/christening-party#by-county`,
+  `/hire/uk/hampshire/christening-party`, and the Southampton christening
+  page linking back up.
+
 ## International
 
 CYV is a global directory, but almost every paying venue is in the UK, and
