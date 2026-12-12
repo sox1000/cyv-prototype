@@ -133,13 +133,13 @@ Each is one of three states, set by the policy engine:
 
 | State | When | What the page does |
 |---|---|---|
-| Indexed | 18th, and 21st in the largest cities, where the page has impressions in Search Console and at least 5 venues have ticked that age | 200, `index,follow`, canonical self, its own intro (what suits that age), in the sitemap |
+| Indexed | 18th, 21st, 30th, 40th and 50th (the big milestone searches), in cities where at least 5 venues have ticked that age; start with the larger cities, then add more as Search Console shows impressions. 16th, 60th and 70th join a city only once it shows steady impressions | 200, `index,follow`, canonical self, its own intro (what suits that age), in the sitemap |
 | Filter view | Every other age and city | 200, `index,follow`, **canonical to the city birthday page**, results filtered to that age, not in the sitemap, not linked from link lists |
 | Redirect | No venue in the city has ticked that age | 301 to the city birthday page |
 
 - Do not combine `noindex` with a canonical to another page; Google treats
   them as conflicting signals. Filter views use the canonical alone.
-- National pages, one per age (18th to 100th), stay indexed with their own
+- National pages, one per age (16th to 100th), stay indexed; 80th, 90th and 100th are national only (no indexed city pages) with their own
   copy on what suits that age, and link to the matching blog post. Keep the
   live URL for them.
 - On the city birthday page, the ages show as **filter chips** (see the
@@ -151,6 +151,11 @@ Each is one of three states, set by the policy engine:
   list everywhere: 16th, 18th, 21st, 30th, 40th, 50th, 60th, 70th, 80th,
   90th, 100th. (Replaces the two different lists in
   occasion-config-filter-registry-spec.md.)
+- Headings and titles never put two numbers together ("12 18th birthday
+  party venues"). When the occasion label starts with a number, write
+  "{count} venues for {occasion} in {place}" in the results heading, and
+  "{Occasion} Venues in {Place}: {count} to Compare" in the title.
+- CYV's own Search Console figures undercount 30th, 40th and 50th: the site ranks around position 25 to 30 for them, and the export shows only the top 1,000 searches. Judge demand from a keyword tool as well.
 - Review the indexed set every quarter from Search Console: an age and city
   with steady impressions moves up to Indexed; one with none for two
   quarters drops to Filter view.
