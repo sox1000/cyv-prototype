@@ -36,7 +36,7 @@ Purpose: eliminate per-occasion template work. The listing template (T1/T1-R) re
   "extraSections": [],
   "defaultSort": "distance",
   "faqSet": "birthday",
-  "subOccasions": ["18th", "21st", "30th", "40th", "50th", "60th", "milestone"]
+  "subOccasions": ["16th", "18th", "21st", "30th", "40th", "50th", "60th", "70th", "80th", "90th", "100th"]
   // subOccasions power the occasion_detail filter now; the policy engine may
   // mint /birthday-party/{sub}/ landing pages later where demand + inventory justify
 }
@@ -84,9 +84,13 @@ Which CMS field feeds each filter, and the filter set per occasion: docs/specs/f
   "control": "checkbox",
   "esField": "occasion_tags",
   "esQueryType": "terms",
-  "options": [ {"label":"18th","value":"birthday-18"}, {"label":"21st","value":"birthday-21"},
-               {"label":"30th","value":"birthday-30"}, {"label":"40th+","value":"birthday-40plus"},
-               {"label":"Kids-friendly","value":"birthday-kids"} ]
+  "options": [ // one per age, values from the CMS Birthday Party dropdown (page-rules-cyv-mv.md)
+               {"label":"16th","value":"birthday-16"}, {"label":"18th","value":"birthday-18"},
+               {"label":"21st","value":"birthday-21"}, {"label":"30th","value":"birthday-30"},
+               {"label":"40th","value":"birthday-40"}, {"label":"50th","value":"birthday-50"},
+               {"label":"60th","value":"birthday-60"}, {"label":"70th","value":"birthday-70"},
+               {"label":"80th","value":"birthday-80"}, {"label":"90th","value":"birthday-90"},
+               {"label":"100th","value":"birthday-100"} ]
 }
 ```
 
