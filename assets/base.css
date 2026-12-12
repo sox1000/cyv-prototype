@@ -796,3 +796,12 @@ button.btn-xl{font-size:1rem}
 .area-index li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:.95rem}
 .area-index li a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent-line);text-underline-offset:3px}
 .area-index li span{color:var(--ink-soft);font-size:.85rem;white-space:nowrap}
+/* Quick facts (v1.29): data-built answers on listing pages, for people and AI search tools */
+.quick-facts{margin:26px 0;padding:20px 22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius)}
+.quick-facts h2{font-size:1.15rem;margin:0}
+.qf-updated{font-size:.82rem;color:var(--ink-soft);margin:4px 0 12px}
+.qf-list{margin:0;border-top:1px solid var(--line)}
+.qf-list>div{display:grid;grid-template-columns:170px 1fr;gap:14px;padding:9px 0;border-bottom:1px solid var(--line)}
+.qf-list dt{font-weight:700;font-size:.9rem;color:var(--ink)}
+.qf-list dd{margin:0;font-size:.92rem;color:var(--ink-soft)}
+@media (max-width:640px){.qf-list>div{grid-template-columns:1fr;gap:2px}}

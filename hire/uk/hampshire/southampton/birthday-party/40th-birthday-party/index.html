@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- T1 LISTING: city × birthday × 40th (v1.27).
-     Policy engine state: filter view: canonical to the city birthday page, not in the sitemap, results filtered to this age.
+     Policy engine state: indexed: 18th or 21st with impressions in Search Console and 5+ venues that ticked this age.
      Milestones: chips = Venue Caters For › Birthday Party dropdown values; rules in docs/page-rules-cyv-mv.md. -->
 <html lang="en-GB">
 <head>
@@ -8,11 +8,11 @@
 <meta name="robots" content="index,follow">
 <title>40th Birthday Party Venues in Southampton: 15 to Compare | ChooseYourVenue</title>
 <meta name="description" content="Compare 15 40th birthday party venues in Southampton: capacities, party packages and prices. Free to enquire, no booking fees.">
-<link rel="canonical" href="https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party"><!-- filter view: canonical to the city birthday page; never combined with noindex -->
+<link rel="canonical" href="https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party/40th-birthday-party"><!-- self -->
 <meta name="geo.region" content="GB-STH"><meta name="geo.placename" content="Southampton"><meta name="geo.position" content="50.9097004;-1.4043509">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChooseYourVenue.com"><meta property="og:locale" content="en_GB">
 <meta property="og:title" content="40th Birthday Party Venues in Southampton">
-<meta property="og:url" content="https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party">
+<meta property="og:url" content="https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party/40th-birthday-party">
 <meta property="og:image" content="https://images.cye-group.com/Assets/303866/big.webp">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -23,6 +23,9 @@
  {"@type":"ListItem","position":4,"name":"Hampshire","item":"https://www.chooseyourvenue.com/hire/uk/hampshire/birthday-party"},
  {"@type":"ListItem","position":5,"name":"Southampton","item":"https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party"},
  {"@type":"ListItem","position":6,"name":"40th Birthday Party"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best venue for a 40th birthday party in Southampton?","acceptedAnswer":{"@type":"Answer","text":"Hotel suites with a dance floor suit dinner and dancing; bars with a private floor suit a drinks party; country houses suit a smarter evening."}},{"@type":"Question","name":"How much does a 40th birthday venue cost in Southampton?","acceptedAnswer":{"@type":"Answer","text":"Hotel packages with a two-course meal usually start at around £35 to £45 per person; bars often waive hire against a minimum spend."}},{"@type":"Question","name":"How many guests come to a 40th?","acceptedAnswer":{"@type":"Answer","text":"Most 40ths have 60 to 120 guests, often with family and children as well as friends."}}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -87,8 +90,8 @@
     <h1>40th Birthday Party Venues in <em>Southampton</em></h1>
     <p class="updated">Updated <strong>December 2026</strong> · 15 venues listed</p>
     <div class="intro">
-      <p class="lead">15 of Southampton's birthday venues host 40th birthday parties. The list below is filtered to them; compare capacities and prices and enquire directly. It's free, with no booking fees.</p>
-      
+      <p class="lead">Many 40ths bring two generations together: friends, family and often children early in the evening. Dinner first and dancing after is the most common plan, so look for a room with space for both. Southampton has waterside hotels at Ocean Village, country houses on the edge of the New Forest and party cruises on Southampton Water.</p>
+      <p>15 Southampton venues host 40th birthdays. Compare capacities and prices below and enquire directly. It's free, with no booking fees.</p>
     </div>
     </div>
     <aside class="glance-card" aria-label="Southampton birthday venues at a glance">
@@ -214,7 +217,7 @@
           <select id="sort"><option>Distance: nearest first</option><option>Price: low – high</option><option>Capacity: large – small</option></select>
         </div>
       </div>
-      <p class="proto-note"><strong>Prototype note:</strong> this is a filter view. The URL is kept (it exists on the live site), but the canonical points to the Southampton birthday page and it is left out of the sitemap, so Google ranks the main page. It has no copy of its own: just the filtered results. Rules: docs/page-rules-cyv-mv.md, Birthday milestones.</p>
+      <p class="proto-note"><strong>Prototype note:</strong> this age page is indexed in Southampton because it has search demand and enough venues. It has its own intro, tips and FAQs. Rules: docs/page-rules-cyv-mv.md, Birthday milestones.</p>
       <div class="venue-grid">
         <article class="venue-card">
           <div class="venue-media"><img src="https://images.cye-group.com/Assets/303866/thumb.webp" alt="Marina view event space at Harbour Hotel Southampton" width="400" height="267" loading="lazy"></div>
@@ -240,11 +243,31 @@
         </article>
       </div>
       <a class="load-more" href="#">Load more venues</a>
+        <!-- Quick facts (v1.29): answers for people and AI search tools, built ONLY from the results data on this page.
+       Each row renders only when the data exists; figures come from the same query as the results (never typed in).
+       Rules: docs/specs/ai-answers.md -->
+  <section class="quick-facts" aria-labelledby="qf-h">
+    <h2 id="qf-h">40th birthday party venues in Southampton: <span>the facts</span></h2>
+    <p class="qf-updated">From 15 listed venues, updated December 2026</p>
+    <dl class="qf-list"><div><dt>Venues</dt><dd>15 venues for 40th birthday parties in Southampton and within 5 miles</dd></div><!-- {count} --><div><dt>Price per person</dt><dd>£29 to £45 for party packages (median £37)</dd></div><!-- {ppMin} to {ppMax}, median {ppMedian}: Packages from (per person) for this occasion --><div><dt>Room hire</dt><dd>Often free against a minimum spend; from £150 where charged</dd></div><!-- {hireFrom} --><div><dt>Guest numbers</dt><dd>From 20 to 340 guests; largest: Blue Funnel Cruises (340)</dd></div><!-- {capMin} to {capMax}, {largestVenue} --><div><dt>Venue types</dt><dd>7 hotels, 4 bars and pubs, 2 unusual venues, 2 country houses</dd></div><!-- {venueTypeCounts}: top 4 Venue Types by count --><div><dt>Step-free access</dt><dd>8 venues</dd></div><!-- {disabledAccessCount} --></dl>
+  </section>
+
       <nav class="planning-help" aria-label="Planning help"><h2>Planning help</h2><a href="/blog/702/questions-to-ask-a-venue">Questions to ask a venue</a><a href="/blog/705/how-much-does-it-cost-to-hire-a-venue">Venue hire costs</a><a href="/blog/703/room-layouts-explained">Room layouts explained</a></nav>
     </section>
   </div>
 </div>
 
+<section class="band">
+  <div class="wrap">
+    <h2>Planning a 40th birthday party in <span>Southampton</span></h2>
+    <h3>Allow space for a meal and a dance floor</h3>
+    <p>For 80 guests seated with a dance floor, look for a room that holds around 100 for a banquet.</p>
+    <h3>Check the late licence</h3>
+    <p>Ask until when the bar serves and when music must stop, and whether a late licence costs extra.</p>
+    <h3>Ask about children</h3>
+    <p>If children are coming early, check the venue's policy and whether there is a quieter space for them.</p>
+  </div>
+</section>
 <div class="wrap">
   <section class="section">
     <h2>Explore birthday venues <span>near Southampton</span></h2>
@@ -263,6 +286,14 @@
   </section>
 </div>
 
+<section class="faq">
+  <div class="wrap">
+    <h2>40th birthday venue FAQs</h2>
+    <details><summary>What is the best venue for a 40th birthday party in Southampton?</summary><p class="answer">Hotel suites with a dance floor suit dinner and dancing; bars with a private floor suit a drinks party; country houses suit a smarter evening.</p></details>
+    <details><summary>How much does a 40th birthday venue cost in Southampton?</summary><p class="answer">Hotel packages with a two-course meal usually start at around £35 to £45 per person; bars often waive hire against a minimum spend.</p></details>
+    <details><summary>How many guests come to a 40th?</summary><p class="answer">Most 40ths have 60 to 120 guests, often with family and children as well as friends.</p></details>
+  </div>
+</section>
 <section class="advertise">
   <div class="wrap">
     <h2>Do you have a birthday party venue in <em>Southampton</em>?</h2>

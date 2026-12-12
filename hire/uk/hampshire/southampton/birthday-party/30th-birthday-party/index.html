@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- T1 LISTING: city × birthday × 30th (v1.27).
-     Policy engine state: filter view: canonical to the city birthday page, not in the sitemap, results filtered to this age.
+     Policy engine state: indexed: 18th or 21st with impressions in Search Console and 5+ venues that ticked this age.
      Milestones: chips = Venue Caters For › Birthday Party dropdown values; rules in docs/page-rules-cyv-mv.md. -->
 <html lang="en-GB">
 <head>
@@ -8,11 +8,11 @@
 <meta name="robots" content="index,follow">
 <title>30th Birthday Party Venues in Southampton: 14 to Compare | ChooseYourVenue</title>
 <meta name="description" content="Compare 14 30th birthday party venues in Southampton: capacities, party packages and prices. Free to enquire, no booking fees.">
-<link rel="canonical" href="https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party"><!-- filter view: canonical to the city birthday page; never combined with noindex -->
+<link rel="canonical" href="https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party/30th-birthday-party"><!-- self -->
 <meta name="geo.region" content="GB-STH"><meta name="geo.placename" content="Southampton"><meta name="geo.position" content="50.9097004;-1.4043509">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ChooseYourVenue.com"><meta property="og:locale" content="en_GB">
 <meta property="og:title" content="30th Birthday Party Venues in Southampton">
-<meta property="og:url" content="https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party">
+<meta property="og:url" content="https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party/30th-birthday-party">
 <meta property="og:image" content="https://images.cye-group.com/Assets/303866/big.webp">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -23,6 +23,9 @@
  {"@type":"ListItem","position":4,"name":"Hampshire","item":"https://www.chooseyourvenue.com/hire/uk/hampshire/birthday-party"},
  {"@type":"ListItem","position":5,"name":"Southampton","item":"https://www.chooseyourvenue.com/hire/uk/hampshire/southampton/birthday-party"},
  {"@type":"ListItem","position":6,"name":"30th Birthday Party"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is a good venue for a 30th birthday in Southampton?","acceptedAnswer":{"@type":"Answer","text":"Bars with a private floor for a drinks party, private dining rooms for a meal with close friends, or a party cruise for something different."}},{"@type":"Question","name":"How much does a 30th birthday venue cost in Southampton?","acceptedAnswer":{"@type":"Answer","text":"Bars often have no hire fee against a minimum spend; dining and party packages usually run from about £25 to £45 per person."}},{"@type":"Question","name":"How many guests come to a 30th birthday party?","acceptedAnswer":{"@type":"Answer","text":"Most 30ths have 30 to 80 guests: close friends for a meal, or a wider circle for a drinks party."}}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -87,8 +90,8 @@
     <h1>30th Birthday Party Venues in <em>Southampton</em></h1>
     <p class="updated">Updated <strong>December 2026</strong> · 14 venues listed</p>
     <div class="intro">
-      <p class="lead">14 of Southampton's birthday venues host 30th birthday parties. The list below is filtered to them; compare capacities and prices and enquire directly. It's free, with no booking fees.</p>
-      
+      <p class="lead">A 30th tends to be a proper night out with friends: drinks, food that is more than a buffet, and a room you can make your own. Southampton has rooftop and marina bars at Ocean Village, private dining rooms in the city centre and party cruises on Southampton Water.</p>
+      <p>14 Southampton venues host 30th birthdays. Compare capacities and prices below and enquire directly. It's free, with no booking fees.</p>
     </div>
     </div>
     <aside class="glance-card" aria-label="Southampton birthday venues at a glance">
@@ -214,7 +217,7 @@
           <select id="sort"><option>Distance: nearest first</option><option>Price: low – high</option><option>Capacity: large – small</option></select>
         </div>
       </div>
-      <p class="proto-note"><strong>Prototype note:</strong> this is a filter view. The URL is kept (it exists on the live site), but the canonical points to the Southampton birthday page and it is left out of the sitemap, so Google ranks the main page. It has no copy of its own: just the filtered results. Rules: docs/page-rules-cyv-mv.md, Birthday milestones.</p>
+      <p class="proto-note"><strong>Prototype note:</strong> this age page is indexed in Southampton because it has search demand and enough venues. It has its own intro, tips and FAQs. Rules: docs/page-rules-cyv-mv.md, Birthday milestones.</p>
       <div class="venue-grid">
         <article class="venue-card">
           <div class="venue-media"><img src="https://images.cye-group.com/Assets/303866/thumb.webp" alt="Marina view event space at Harbour Hotel Southampton" width="400" height="267" loading="lazy"></div>
@@ -251,11 +254,31 @@
         </article>
       </div>
       <a class="load-more" href="#">Load more venues</a>
+        <!-- Quick facts (v1.29): answers for people and AI search tools, built ONLY from the results data on this page.
+       Each row renders only when the data exists; figures come from the same query as the results (never typed in).
+       Rules: docs/specs/ai-answers.md -->
+  <section class="quick-facts" aria-labelledby="qf-h">
+    <h2 id="qf-h">30th birthday party venues in Southampton: <span>the facts</span></h2>
+    <p class="qf-updated">From 14 listed venues, updated December 2026</p>
+    <dl class="qf-list"><div><dt>Venues</dt><dd>14 venues for 30th birthday parties in Southampton and within 5 miles</dd></div><!-- {count} --><div><dt>Price per person</dt><dd>£18 to £45 for party packages (median £29)</dd></div><!-- {ppMin} to {ppMax}, median {ppMedian}: Packages from (per person) for this occasion --><div><dt>Room hire</dt><dd>Often free against a minimum spend; from £150 where charged</dd></div><!-- {hireFrom} --><div><dt>Guest numbers</dt><dd>From 20 to 340 guests; largest: Blue Funnel Cruises (340)</dd></div><!-- {capMin} to {capMax}, {largestVenue} --><div><dt>Venue types</dt><dd>6 hotels, 4 bars and pubs, 2 unusual venues, 2 country houses</dd></div><!-- {venueTypeCounts}: top 4 Venue Types by count --><div><dt>Step-free access</dt><dd>5 venues</dd></div><!-- {disabledAccessCount} --></dl>
+  </section>
+
       <nav class="planning-help" aria-label="Planning help"><h2>Planning help</h2><a href="/blog/702/questions-to-ask-a-venue">Questions to ask a venue</a><a href="/blog/705/how-much-does-it-cost-to-hire-a-venue">Venue hire costs</a><a href="/blog/703/room-layouts-explained">Room layouts explained</a></nav>
     </section>
   </div>
 </div>
 
+<section class="band">
+  <div class="wrap">
+    <h2>Planning a 30th birthday party in <span>Southampton</span></h2>
+    <h3>Decide on dinner or drinks</h3>
+    <p>A sit-down meal for 20 to 40 suits a private dining room; a drinks party for 60 or more suits a bar with a private floor.</p>
+    <h3>Ask what the minimum spend covers</h3>
+    <p>Many bars waive room hire against a minimum spend. Check whether it includes food, and what happens if you fall short.</p>
+    <h3>Book Fridays early</h3>
+    <p>Friday and Saturday nights go first, often two to three months ahead.</p>
+  </div>
+</section>
 <div class="wrap">
   <section class="section">
     <h2>Explore birthday venues <span>near Southampton</span></h2>
@@ -274,6 +297,14 @@
   </section>
 </div>
 
+<section class="faq">
+  <div class="wrap">
+    <h2>30th birthday venue FAQs</h2>
+    <details><summary>What is a good venue for a 30th birthday in Southampton?</summary><p class="answer">Bars with a private floor for a drinks party, private dining rooms for a meal with close friends, or a party cruise for something different.</p></details>
+    <details><summary>How much does a 30th birthday venue cost in Southampton?</summary><p class="answer">Bars often have no hire fee against a minimum spend; dining and party packages usually run from about £25 to £45 per person.</p></details>
+    <details><summary>How many guests come to a 30th birthday party?</summary><p class="answer">Most 30ths have 30 to 80 guests: close friends for a meal, or a wider circle for a drinks party.</p></details>
+  </div>
+</section>
 <section class="advertise">
   <div class="wrap">
     <h2>Do you have a birthday party venue in <em>Southampton</em>?</h2>
