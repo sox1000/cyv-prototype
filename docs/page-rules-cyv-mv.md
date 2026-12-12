@@ -151,6 +151,10 @@ Each is one of three states, set by the policy engine:
   list everywhere: 16th, 18th, 21st, 30th, 40th, 50th, 60th, 70th, 80th,
   90th, 100th. (Replaces the two different lists in
   occasion-config-filter-registry-spec.md.)
+- Headings and titles never put two numbers together ("12 18th birthday
+  party venues"). When the occasion label starts with a number, write
+  "{count} venues for {occasion} in {place}" in the results heading, and
+  "{Occasion} Venues in {Place}: {count} to Compare" in the title.
 - Review the indexed set every quarter from Search Console: an age and city
   with steady impressions moves up to Indexed; one with none for two
   quarters drops to Filter view.
